@@ -1,28 +1,25 @@
 {
-  "startedAt": "2026-11-29T00:56:02.248Z",
+  "startedAt": "2026-11-29T01:41:54.814Z",
   "request": {
     "version": "1.2.0",
-    "build": "54",
+    "build": "55",
     "withdraw": true,
     "whatsNew": "The battles move.\n\nMonster Ambush and Warpath fights are now real fights. Your warrior winds up, strikes, takes hits and lands the finishing blow, and every monster fights back with its own attacks: claws, slams, fire, roars and ranged shots.\n\n- New battle animation for every rank warrior and 90 monsters.\n- Sound on every hit, a war drum for each round, and battle music.\n- Haptics you can feel when a blow lands.\n- Your whole team stands together and fights together on the Warpath.\n\nAlso in this version:\n- Warpath fights now measure your team against all four of a monster's stats, and the later monsters are rebalanced.\n- The Warpath map is one winding trail.\n- A \"How it works\" button on every main screen opens a short video for that screen.",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": true,
-    "screenshots": {
-      "APP_IPHONE_65": "ops/app-store/screenshots/iphone-65"
-    },
-    "note": "Kyle saw the new screenshot set and said 'Pull and resubmit' (2026-11-28). Takes 1.2.0 back from review, replaces the eight iPhone screenshots (Future Self with Kyle's own photos, moving battles, then six Glacier screens) and sends it again. Same build and text."
+    "note": "Kyle picked the new Glacier icon and said 'Rebuild and resubmit' (2026-11-28). Same code as build 54 plus the new icon (qualia-fitness PR 43). Takes 1.2.0 back from review, swaps the build and sends it again. Screenshots and text unchanged."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-11-29T00:56:02.248Z"
+      "at": "2026-11-29T01:41:54.814Z"
     },
     {
       "step": "version",
       "status": "found",
-      "at": "2026-11-29T00:56:02.497Z",
+      "at": "2026-11-29T01:41:55.237Z",
       "id": "5e5c3794-3857-44e5-b5e7-70cf9f7edbff",
       "state": "WAITING_FOR_REVIEW",
       "releaseType": "AFTER_APPROVAL"
@@ -30,49 +27,50 @@
     {
       "step": "withdraw",
       "status": "requested",
-      "at": "2026-11-29T00:56:03.477Z",
-      "reviewSubmissionId": "7295385a-6b57-48b7-aa55-be6e0da08b54",
+      "at": "2026-11-29T01:41:56.673Z",
+      "reviewSubmissionId": "bb161306-3b55-433a-bc8c-a33066943cd2",
       "state": "CANCELING"
     },
     {
       "step": "withdrawWait",
       "status": "ok",
-      "at": "2026-11-29T00:56:23.619Z",
+      "at": "2026-11-29T01:42:16.993Z",
       "state": "DEVELOPER_REJECTED",
       "polls": 1
     },
     {
       "step": "version",
       "status": "editable again",
-      "at": "2026-11-29T00:56:23.769Z",
+      "at": "2026-11-29T01:42:17.176Z",
       "id": "5e5c3794-3857-44e5-b5e7-70cf9f7edbff",
       "state": "DEVELOPER_REJECTED"
     },
     {
       "step": "build",
       "status": "valid",
-      "at": "2026-11-29T00:56:23.857Z",
-      "id": "cc5ceb10-2260-498a-805b-631dbb0fac93",
-      "uploadedDate": "2026-11-28T16:07:25-08:00",
+      "at": "2026-11-29T01:42:17.373Z",
+      "id": "a55eeb55-c234-4a47-8dd2-d3325e4e2dfc",
+      "uploadedDate": "2026-11-28T17:39:42-08:00",
       "usesNonExemptEncryption": false,
       "polls": 1
     },
     {
       "step": "exportCompliance",
       "status": "already set",
-      "at": "2026-11-29T00:56:23.857Z",
+      "at": "2026-11-29T01:42:17.373Z",
       "usesNonExemptEncryption": false
     },
     {
       "step": "attachBuild",
-      "status": "already attached",
-      "at": "2026-11-29T00:56:23.857Z",
-      "buildId": "cc5ceb10-2260-498a-805b-631dbb0fac93"
+      "status": "ok",
+      "at": "2026-11-29T01:42:20.584Z",
+      "buildId": "a55eeb55-c234-4a47-8dd2-d3325e4e2dfc",
+      "replaced": "cc5ceb10-2260-498a-805b-631dbb0fac93"
     },
     {
       "step": "versionLocalization",
       "status": "ok",
-      "at": "2026-11-29T00:56:24.078Z",
+      "at": "2026-11-29T01:42:21.007Z",
       "id": "46b889e8-e26d-459c-b73f-f0f631554d8b",
       "before": {
         "whatsNew": "The battles move.\n\nMonster Ambush and Warpath fights are now real fights. Your warrior winds up, strikes, takes hits and lands the finishing blow, and every monster fights back with its own attacks: claws, slams, fire, roars and ranged shots.\n\n- New battle animation for every rank warrior and 90 monsters.\n- Sound on every hit, a war drum for each round, and battle music.\n- Haptics you can feel when a blow lands.\n- Your whole team stands together and fights together on the Warpath.\n\nAlso in this version:\n- Warpath fights now measure your team against all four of a monster's stats, and the later monsters are rebalanced.\n- The Warpath map is one winding trail.\n- A \"How it works\" button on every main screen opens a short video for that screen."
@@ -84,106 +82,47 @@
     {
       "step": "appInfoLocalization",
       "status": "skipped",
-      "at": "2026-11-29T00:56:24.078Z",
+      "at": "2026-11-29T01:42:21.007Z",
       "reason": "no subtitle or privacyPolicyUrl in the request"
     },
     {
-      "step": "screenshots APP_IPHONE_65",
-      "status": "ok",
-      "at": "2026-11-29T00:56:45.219Z",
-      "setId": "a9fd8e96-b9fe-4995-9547-d186b036f75c",
-      "removed": 8,
-      "uploaded": [
-        {
-          "id": "3e000019-3065-8a53-803a-349c099ffedb",
-          "fileName": "01-future-self.png",
-          "bytes": 1578192,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "30c00019-3065-8a53-8031-f653cba99862",
-          "fileName": "02-battles.png",
-          "bytes": 1905045,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "20000019-3065-8a53-801e-dce3789b40e5",
-          "fileName": "03-log-workout.png",
-          "bytes": 423219,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "80c00019-3065-8a53-8012-b7148fdf15cb",
-          "fileName": "04-team-warpath.png",
-          "bytes": 1433424,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "3b400019-3065-8a53-8006-270a9cd48d84",
-          "fileName": "05-home.png",
-          "bytes": 918266,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "6b800019-3065-8a53-8012-867c5f64fe9d",
-          "fileName": "06-equip.png",
-          "bytes": 1413176,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "5d800019-3065-8a53-803a-fa348c044912",
-          "fileName": "07-arena.png",
-          "bytes": 704424,
-          "state": "COMPLETE",
-          "errors": []
-        },
-        {
-          "id": "13800019-3065-8a53-802e-45b50ca27b5f",
-          "fileName": "08-ranks.png",
-          "bytes": 488569,
-          "state": "COMPLETE",
-          "errors": []
-        }
-      ]
+      "step": "screenshots",
+      "status": "skipped",
+      "at": "2026-11-29T01:42:21.007Z",
+      "reason": "not in the request"
     },
     {
       "step": "releaseType",
       "status": "ok",
-      "at": "2026-11-29T00:56:46.307Z",
+      "at": "2026-11-29T01:42:21.789Z",
       "before": "AFTER_APPROVAL",
       "after": "AFTER_APPROVAL"
     },
     {
       "step": "reviewSubmission",
       "status": "created",
-      "at": "2026-11-29T00:56:49.347Z",
-      "id": "bb161306-3b55-433a-bc8c-a33066943cd2",
+      "at": "2026-11-29T01:42:24.704Z",
+      "id": "8ce95f49-68cd-4f4a-8ee2-121c58c06a42",
       "state": "READY_FOR_REVIEW"
     },
     {
       "step": "reviewSubmissionItem",
       "status": "created",
-      "at": "2026-11-29T00:56:53.827Z",
-      "id": "YmIxNjEzMDYtM2I1NS00MzNhLWJjOGMtYTMzMDY2OTQzY2QyfDZ8ODk2Mzg3MTY4",
+      "at": "2026-11-29T01:42:29.176Z",
+      "id": "OGNlOTVmNDktNjhjZC00ZjRhLThlZTItMTIxYzU4YzA2YTQyfDZ8ODk2Mzg3MTY4",
       "state": "READY_FOR_REVIEW"
     },
     {
       "step": "submit",
       "status": "ok",
-      "at": "2026-11-29T00:56:58.798Z",
-      "reviewSubmissionId": "bb161306-3b55-433a-bc8c-a33066943cd2",
+      "at": "2026-11-29T01:42:34.940Z",
+      "reviewSubmissionId": "8ce95f49-68cd-4f4a-8ee2-121c58c06a42",
       "state": "WAITING_FOR_REVIEW",
-      "submittedDate": "2026-11-29T00:56:57.253Z"
+      "submittedDate": "2026-11-29T01:42:33.428Z"
     }
   ],
   "ok": true,
   "reviewSubmissionState": "WAITING_FOR_REVIEW",
   "finalVersionState": "WAITING_FOR_REVIEW",
-  "finishedAt": "2026-11-29T00:57:00.348Z"
+  "finishedAt": "2026-11-29T01:42:35.671Z"
 }
