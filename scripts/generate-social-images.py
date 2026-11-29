@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(SCRIPT_DIR)
 PUBLIC = os.path.join(ROOT, "public")
-SOCIAL_DIR = os.path.join(PUBLIC, "social")
+SOCIAL_DIR = os.environ.get("SOCIAL_OUT") or os.path.join(PUBLIC, "social")  # SOCIAL_OUT: write somewhere else for a trial run
 MONSTERS_DIR = os.path.join(PUBLIC, "monsters")
 SCREENSHOTS_DIR = os.path.join(PUBLIC, "screenshots")
 
@@ -20,13 +20,13 @@ SCREENSHOTS_DIR = os.path.join(PUBLIC, "screenshots")
 W, H = 1080, 1350
 
 # Brand colors
-BG_COLOR = (15, 15, 26)        # #0F0F1A
-SURFACE = (26, 26, 46)         # #1A1A2E
-PRIMARY = (124, 58, 237)       # #7C3AED
-PRIMARY_LIGHT = (167, 139, 250) # #A78BFA
-ACCENT = (6, 182, 212)         # #06B6D4
-TEXT = (230, 230, 240)
-TEXT_MUTED = (140, 140, 160)
+BG_COLOR = (11, 22, 34)        # #0B1622
+SURFACE = (16, 30, 46)         # #101E2E
+PRIMARY = (108, 203, 234)      # #6CCBEA
+PRIMARY_LIGHT = (169, 226, 245) # #A9E2F5
+ACCENT = (234, 248, 255)       # #EAF8FF
+TEXT = (237, 243, 249)         # #EDF3F9
+TEXT_MUTED = (159, 179, 200)   # #9FB3C8
 GOLD = (245, 158, 11)          # #F59E0B
 RED = (239, 68, 68)            # #EF4444
 
@@ -46,10 +46,10 @@ GROUP_COLORS = {
     "frost": (245, 158, 11),
     "kraken": (245, 158, 11),
     "swarm": (245, 158, 11),
-    "shadow": (168, 85, 247),   # purple
-    "ancient": (168, 85, 247),
-    "dragon": (168, 85, 247),
-    "world": (168, 85, 247),
+    "shadow": (108, 203, 234),  # ice blue
+    "ancient": (108, 203, 234),
+    "dragon": (108, 203, 234),
+    "world": (108, 203, 234),
     "titan": (239, 68, 68),     # red
     "allfather": (239, 68, 68),
     "ragnarok": (239, 68, 68),
@@ -266,8 +266,8 @@ def create_screenshot_post(screenshot_name, output_name, title=None, subtitle=No
         ss = Image.open(ss_path).convert("RGBA")
         sw, sh = ss.size
 
-        # Crop the screenshot to remove status bar (top ~120px) and nav bar (bottom ~180px)
-        crop_top = int(sh * 0.05)   # Skip status bar
+        # The Glacier screens have no status bar, so only the bottom tab bar is trimmed
+        crop_top = 0
         crop_bottom = int(sh * 0.07) # Skip bottom nav
         ss = ss.crop((0, crop_top, sw, sh - crop_bottom))
         sw, sh = ss.size
@@ -282,7 +282,7 @@ def create_screenshot_post(screenshot_name, output_name, title=None, subtitle=No
 
         # If taller than available space, crop from center
         if new_h > available_h:
-            crop_y = (new_h - available_h) // 3  # Bias toward top (show the good stuff)
+            crop_y = 0  # Keep the top of the screen, so its own header shows under the title
             ss = ss.crop((0, crop_y, new_w, crop_y + available_h))
 
         # Flatten alpha onto dark background
@@ -344,20 +344,19 @@ def main():
         create_monster_card(slug, data, output_path)
 
     print("\nGenerating screenshot posts...")
+    # Screens in the Glacier look, from public/screenshots. The output names start with
+    # "post-" so they never replace the 1200x630 share image at social/home-screen.jpg.
     screenshots = [
-        ("home-screen.png", "home-screen.jpg", "DEPARTURE", "Fitness Quest"),
-        ("transformation.png", "transformation.jpg", "DEPARTURE", "AI Future Self"),
-        ("workout-log.png", "workout-log.jpg", "DEPARTURE", "Workout Tracker"),
-        ("team-journey.png", "team-journey.jpg", "DEPARTURE", "Team Journey"),
-        ("equipment.png", "equipment.jpg", "DEPARTURE", "Equipment & Loot"),
-        ("exercise-picker.png", "exercise-picker.jpg", "DEPARTURE", "Exercise Picker"),
-        ("challenges.png", "challenges.jpg", "DEPARTURE", "Daily Challenges"),
-        ("shop-armory.png", "shop-armory.jpg", "DEPARTURE", "The Armory"),
-        ("training-log.png", "training-log.jpg", "DEPARTURE", "Training Log"),
-        ("battle-results.png", "battle-results.jpg", "DEPARTURE", "Battle Results"),
-        ("premium-store.png", "premium-store.jpg", "DEPARTURE", "Premium Store"),
-        ("onboarding.png", "onboarding.jpg", "DEPARTURE", "Get Started"),
-        ("home-warlord.png", "home-warlord.jpg", "DEPARTURE", "Your Progress"),
+        ("home-screen.png", "post-home.jpg", "DEPARTURE", "Fitness Quest"),
+        ("future-self.png", "post-future-self.jpg", "DEPARTURE", "AI Future Self"),
+        ("battles.png", "post-battles.jpg", "DEPARTURE", "Monster Battles"),
+        ("log-workout.png", "post-log-workout.jpg", "DEPARTURE", "Workout Tracker"),
+        ("train.png", "post-train.jpg", "DEPARTURE", "Training Log"),
+        ("arena.png", "post-arena.jpg", "DEPARTURE", "The Arena"),
+        ("team-warpath.png", "post-team-warpath.jpg", "DEPARTURE", "Team Warpath"),
+        ("equip.png", "post-equip.jpg", "DEPARTURE", "Equipment & Loot"),
+        ("shop.png", "post-shop.jpg", "DEPARTURE", "The Armory"),
+        ("ranks.png", "post-ranks.jpg", "DEPARTURE", "24 Ranks: Recruit to Legend"),
     ]
 
     for ss_name, out_name, title, subtitle in screenshots:
@@ -365,12 +364,6 @@ def main():
             create_screenshot_post(ss_name, out_name, title, subtitle)
         else:
             print(f"  SKIP (not found): {ss_name}")
-
-    # Create ranks post (reuse home-warlord or home-screen)
-    create_screenshot_post("home-warlord.png", "ranks.jpg", "DEPARTURE", "24 Ranks: Recruit to Legend")
-
-    # Create anti-cheat post (reuse workout-log or training-log)
-    create_screenshot_post("training-log.png", "anti-cheat.jpg", "DEPARTURE", "Anti-Cheat System")
 
     print(f"\nDone! All images saved to {SOCIAL_DIR}")
 
