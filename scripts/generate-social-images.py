@@ -29,6 +29,7 @@ TEXT = (237, 243, 249)         # #EDF3F9
 TEXT_MUTED = (159, 179, 200)   # #9FB3C8
 GOLD = (245, 158, 11)          # #F59E0B
 RED = (239, 68, 68)            # #EF4444
+SURFACE_LINE = (43, 95, 120)    # #2B5F78, the outline around cards and photos
 
 # Group colors
 GROUP_COLORS = {
@@ -335,6 +336,74 @@ def create_screenshot_post(screenshot_name, output_name, title=None, subtitle=No
     img.save(output_path, "JPEG", quality=92)
     print(f"  Created: {output_name}")
 
+def create_future_self_post(output_name):
+    """Future Self post: the photo from today beside the AI picture of the goal, both shown whole.
+
+    The two photos are cut out of public/screenshots/future-self.png, where they sit one above
+    the other. The usual screenshot post fills the width and would cut the second photo off.
+    """
+    src_path = os.path.join(SCREENSHOTS_DIR, "future-self.png")
+    if not os.path.exists(src_path):
+        print("  SKIP (not found): future-self.png")
+        return
+    src = Image.open(src_path).convert("RGB")
+    img = Image.new("RGB", (W, H), BG_COLOR)
+    draw = ImageDraw.Draw(img)
+
+    title = "DEPARTURE. AI Future Self"
+    font_brand = get_font(32)
+    bbox = draw.textbbox((0, 0), title, font=font_brand)
+    draw.text(((W - (bbox[2] - bbox[0])) // 2, 12), title, fill=PRIMARY, font=font_brand)
+
+    # Headline, wrapped to the width of the picture
+    font_head = get_font(64)
+    lines, cur = [], ""
+    for word in "Turn a selfie into the body you are training for.".split():
+        trial = (cur + " " + word).strip()
+        if draw.textlength(trial, font=font_head) <= W - 120:
+            cur = trial
+        else:
+            lines.append(cur)
+            cur = word
+    lines.append(cur)
+    y = 230
+    for line in lines:
+        draw.text(((W - draw.textlength(line, font=font_head)) // 2, y), line, fill=TEXT, font=font_head)
+        y += 80
+
+    # The two photos side by side, each with its label above it
+    size, gap = 500, 24
+    left = (W - 2 * size - gap) // 2
+    top = y + 110
+    font_label = get_font(30)
+    photos = [
+        ("TODAY", (82, 162, 678, 758), TEXT_MUTED, SURFACE_LINE),
+        ("YOUR FUTURE SELF", (82, 845, 678, 1441), PRIMARY, PRIMARY),
+    ]
+    for i, (label, box, label_color, outline) in enumerate(photos):
+        x = left + i * (size + gap)
+        draw.text((x + 4, top - 48), label, fill=label_color, font=font_label)
+        photo = src.crop(box).resize((size, size), Image.LANCZOS)
+        mask = Image.new("L", (size, size), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, size - 1, size - 1], radius=28, fill=255)
+        img.paste(photo, (x, top), mask)
+        draw.rounded_rectangle([x, top, x + size - 1, top + size - 1], radius=28, outline=outline, width=4)
+
+    # What the feature does, in two centered lines
+    font_body = get_font(34)
+    y = top + size + 70
+    for line in ("Take a selfie and set a goal for fat loss or muscle gain.",
+                 "The app uses AI to picture how you could look when you reach it."):
+        draw.text(((W - draw.textlength(line, font=font_body)) // 2, y), line, fill=TEXT_MUTED, font=font_body)
+        y += 50
+
+    font_url = get_font(14)
+    url = "departure.engagequalia.com"
+    draw.text(((W - draw.textlength(url, font=font_url)) // 2, H - 22), url, fill=TEXT_MUTED, font=font_url)
+
+    img.save(os.path.join(SOCIAL_DIR, output_name), "JPEG", quality=92)
+    print(f"  Created: {output_name}")
+
 def main():
     os.makedirs(SOCIAL_DIR, exist_ok=True)
 
@@ -348,7 +417,6 @@ def main():
     # "post-" so they never replace the 1200x630 share image at social/home-screen.jpg.
     screenshots = [
         ("home-screen.png", "post-home.jpg", "DEPARTURE", "Fitness Quest"),
-        ("future-self.png", "post-future-self.jpg", "DEPARTURE", "AI Future Self"),
         ("battles.png", "post-battles.jpg", "DEPARTURE", "Monster Battles"),
         ("log-workout.png", "post-log-workout.jpg", "DEPARTURE", "Workout Tracker"),
         ("train.png", "post-train.jpg", "DEPARTURE", "Training Log"),
@@ -364,6 +432,9 @@ def main():
             create_screenshot_post(ss_name, out_name, title, subtitle)
         else:
             print(f"  SKIP (not found): {ss_name}")
+
+    # Future Self has its own layout, so both photos show whole
+    create_future_self_post("post-future-self.jpg")
 
     print(f"\nDone! All images saved to {SOCIAL_DIR}")
 
