@@ -14,7 +14,7 @@ const path = require("path");
 require("dotenv").config({ path: path.resolve(__dirname, "../.env") });
 
 const WEBHOOK_URL = process.env.DISCORD_WEBHOOK_URL;
-const DEPARTURE_PURPLE = 0x7c3aed; // matches brand primary color
+const DEPARTURE_PURPLE = 0x6ccbea; // Glacier primary (--color-primary), since 2026-11-28
 
 function parseArgs(argv) {
   const args = {};
