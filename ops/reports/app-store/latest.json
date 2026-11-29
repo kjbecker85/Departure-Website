@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T00:09:48.201Z",
-  "startedAt": "2026-11-29T00:07:24.920Z",
+  "generatedAt": "2026-11-29T00:57:02.422Z",
+  "startedAt": "2026-11-29T00:56:02.244Z",
   "trigger": "push",
-  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46204836528",
+  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46208740710",
   "ok": true,
   "errors": [],
   "applied": null,
@@ -222,59 +222,59 @@
         "displayType": "APP_IPHONE_65",
         "images": [
           {
-            "fileName": "01-log-list.png",
+            "fileName": "01-future-self.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/9SEOk4uay1LD-LZBVQeKKA/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/rO_SWhNTE7lCuWxcg4HR6Q/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "02-team.png",
+            "fileName": "02-battles.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/FavXhZGAEnT5d_KfwAbotA/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/3OMOKGjAmw4CCwPYCxLfgw/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "03-summary.png",
+            "fileName": "03-log-workout.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/F-7EUP8Ybe_KEFfEuTDjdQ/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/k8w3sLfwxwtUpg5GYTYgOA/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "04-home.png",
+            "fileName": "04-team-warpath.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/0Py4kTJT4A24knnZM3pHDw/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/dYWG-7iO-jQT-Y-ZlMQ_1w/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "05-log-empty.png",
+            "fileName": "05-home.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/cVbXi702nsJ6A4ScYMuVNw/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/hnm2liFsWKkQNMMDbRmT-g/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
             "fileName": "06-equip.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/0tf2s1EWSTRmAGArALrAYw/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/C9gZx7k-T2UMxGfT5-0NhA/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "07-trophy.png",
+            "fileName": "07-arena.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/G5LWvbQWBZaKSS_ncP6WlQ/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/lbHxb6LANP1TmkJRjWTNPA/1284x2778bb.png",
             "state": "COMPLETE"
           },
           {
-            "fileName": "08-heatmap.png",
+            "fileName": "08-ranks.png",
             "width": 1284,
             "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/sPruHQvIzm8bgo58-kHrdA/1284x2778bb.png",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/pmX5O9NJAbAQirdoXA0y1A/1284x2778bb.png",
             "state": "COMPLETE"
           }
         ]
