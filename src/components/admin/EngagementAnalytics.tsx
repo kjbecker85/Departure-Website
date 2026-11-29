@@ -48,7 +48,7 @@ export function EngagementAnalytics() {
     });
   }, []);
 
-  if (loading) return <p style={{ color: '#94A3B8' }}>Loading analytics...</p>;
+  if (loading) return <p style={{ color: '#9FB3C8' }}>Loading analytics...</p>;
 
   const engaged = targets.filter((t) => t.status === 'engaged');
   const skipped = targets.filter((t) => t.status === 'skipped');
@@ -99,14 +99,14 @@ export function EngagementAnalytics() {
   const maxCatCount = Math.max(...Object.values(categories), 1);
 
   const catColors: Record<string, string> = {
-    'RPG/Gamified': '#7C3AED',
+    'RPG/Gamified': '#6CCBEA',
     'Fitness Apps': '#06B6D4',
     'Workout Tracking': '#10B981',
     'Motivation': '#F59E0B',
-    'Fitness Games': '#A78BFA',
+    'Fitness Games': '#A9E2F5',
     'Personal Records': '#EF4444',
     'Gym Partners': '#F97316',
-    'Other': '#94A3B8',
+    'Other': '#9FB3C8',
   };
 
   return (
@@ -131,98 +131,98 @@ export function EngagementAnalytics() {
 
         return (
           <div style={{ marginBottom: '28px' }}>
-            <h4 style={{ color: '#F1F5F9', fontSize: '16px', fontWeight: 600, margin: '0 0 16px' }}>
+            <h4 style={{ color: '#EDF3F9', fontSize: '16px', fontWeight: 600, margin: '0 0 16px' }}>
               Post Performance by Platform
             </h4>
 
             {/* Total engagement summary */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', marginBottom: '16px' }}>
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
                 <p style={{ color: '#EF4444', fontSize: '24px', fontWeight: 700, margin: 0 }}>❤️ {allLikes}</p>
-                <p style={{ color: '#94A3B8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Total Likes</p>
+                <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Total Likes</p>
               </div>
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
                 <p style={{ color: '#06B6D4', fontSize: '24px', fontWeight: 700, margin: 0 }}>💬 {allComments}</p>
-                <p style={{ color: '#94A3B8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Total Comments</p>
+                <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Total Comments</p>
               </div>
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px', textAlign: 'center' }}>
                 <p style={{ color: '#10B981', fontSize: '24px', fontWeight: 700, margin: 0 }}>📊 {postMetrics.length}</p>
-                <p style={{ color: '#94A3B8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Posts Published</p>
+                <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase' }}>Posts Published</p>
               </div>
             </div>
 
             {/* Platform breakdown */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', marginBottom: '16px' }}>
               {/* X */}
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px' }}>
-                <h5 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>𝕏 Twitter</h5>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px' }}>
+                <h5 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>𝕏 Twitter</h5>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Likes</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Likes</span>
                     <span style={{ color: '#EF4444', fontSize: '13px', fontWeight: 600 }}>{xTotal.likes}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Retweets</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Retweets</span>
                     <span style={{ color: '#10B981', fontSize: '13px', fontWeight: 600 }}>{xTotal.retweets}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Replies</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Replies</span>
                     <span style={{ color: '#06B6D4', fontSize: '13px', fontWeight: 600 }}>{xTotal.replies}</span>
                   </div>
                 </div>
               </div>
               {/* Instagram */}
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px' }}>
-                <h5 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>📸 Instagram</h5>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px' }}>
+                <h5 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>📸 Instagram</h5>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Likes</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Likes</span>
                     <span style={{ color: '#EF4444', fontSize: '13px', fontWeight: 600 }}>{igTotal.likes}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Comments</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Comments</span>
                     <span style={{ color: '#06B6D4', fontSize: '13px', fontWeight: 600 }}>{igTotal.comments}</span>
                   </div>
                 </div>
               </div>
               {/* Facebook */}
-              <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px' }}>
-                <h5 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>📘 Facebook</h5>
+              <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px' }}>
+                <h5 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>📘 Facebook</h5>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Likes</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Likes</span>
                     <span style={{ color: '#EF4444', fontSize: '13px', fontWeight: 600 }}>{fbTotal.likes}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Comments</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Comments</span>
                     <span style={{ color: '#06B6D4', fontSize: '13px', fontWeight: 600 }}>{fbTotal.comments}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#94A3B8', fontSize: '12px' }}>Shares</span>
-                    <span style={{ color: '#7C3AED', fontSize: '13px', fontWeight: 600 }}>{fbTotal.shares}</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '12px' }}>Shares</span>
+                    <span style={{ color: '#6CCBEA', fontSize: '13px', fontWeight: 600 }}>{fbTotal.shares}</span>
                   </div>
                 </div>
               </div>
             </div>
 
             {/* Per-post metrics table */}
-            <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '16px' }}>
-              <h5 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>Per Post Breakdown</h5>
+            <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '16px' }}>
+              <h5 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 12px' }}>Per Post Breakdown</h5>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 {postMetrics.map((p) => (
                   <div key={p.id} style={{
                     display: 'flex', alignItems: 'center', gap: '12px',
-                    padding: '8px 10px', borderRadius: '6px', background: '#252540',
+                    padding: '8px 10px', borderRadius: '6px', background: '#20344A',
                   }}>
                     {p.image_path && (
                       <img src={`https://departure.engagequalia.com/${p.image_path}`} alt="" style={{ width: '36px', height: '45px', borderRadius: '4px', objectFit: 'cover' }} />
                     )}
-                    <span style={{ color: '#94A3B8', fontSize: '11px', width: '70px', flexShrink: 0 }}>{p.scheduled_date}</span>
-                    <span style={{ color: '#F1F5F9', fontSize: '12px', width: '70px', flexShrink: 0, textTransform: 'capitalize' }}>{p.post_type}</span>
+                    <span style={{ color: '#9FB3C8', fontSize: '11px', width: '70px', flexShrink: 0 }}>{p.scheduled_date}</span>
+                    <span style={{ color: '#EDF3F9', fontSize: '12px', width: '70px', flexShrink: 0, textTransform: 'capitalize' }}>{p.post_type}</span>
                     <div style={{ flex: 1, display: 'flex', gap: '16px', justifyContent: 'flex-end' }}>
-                      <span style={{ color: '#94A3B8', fontSize: '11px' }}>𝕏 {p.x_likes}❤ {p.x_retweets}🔁 {p.x_replies}💬</span>
-                      <span style={{ color: '#94A3B8', fontSize: '11px' }}>📸 {p.ig_likes}❤ {p.ig_comments}💬</span>
-                      <span style={{ color: '#94A3B8', fontSize: '11px' }}>📘 {p.fb_likes}❤ {p.fb_comments}💬 {p.fb_shares}↗</span>
+                      <span style={{ color: '#9FB3C8', fontSize: '11px' }}>𝕏 {p.x_likes}❤ {p.x_retweets}🔁 {p.x_replies}💬</span>
+                      <span style={{ color: '#9FB3C8', fontSize: '11px' }}>📸 {p.ig_likes}❤ {p.ig_comments}💬</span>
+                      <span style={{ color: '#9FB3C8', fontSize: '11px' }}>📘 {p.fb_likes}❤ {p.fb_comments}💬 {p.fb_shares}↗</span>
                     </div>
                   </div>
                 ))}
@@ -237,35 +237,35 @@ export function EngagementAnalytics() {
         {[
           { label: 'Total Engaged', value: engaged.length, color: '#10B981' },
           { label: 'Unique Accounts', value: uniqueAccounts, color: '#06B6D4' },
-          { label: 'Est. Reach', value: totalReach > 1000 ? `${(totalReach / 1000).toFixed(1)}K` : totalReach, color: '#7C3AED' },
-          { label: 'Skipped', value: skipped.length, color: '#94A3B8' },
+          { label: 'Est. Reach', value: totalReach > 1000 ? `${(totalReach / 1000).toFixed(1)}K` : totalReach, color: '#6CCBEA' },
+          { label: 'Skipped', value: skipped.length, color: '#9FB3C8' },
         ].map(({ label, value, color }) => (
           <div key={label} style={{
-            background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px',
+            background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px',
             padding: '16px', textAlign: 'center',
           }}>
             <p style={{ color, fontSize: '28px', fontWeight: 700, margin: 0 }}>{value}</p>
-            <p style={{ color: '#94A3B8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase', letterSpacing: '0.5px' }}>{label}</p>
+            <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '4px 0 0', textTransform: 'uppercase', letterSpacing: '0.5px' }}>{label}</p>
           </div>
         ))}
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '28px' }}>
         {/* Daily Activity */}
-        <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '20px' }}>
-          <h4 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
+        <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '20px' }}>
+          <h4 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
             Daily Engagements
           </h4>
           {days.length === 0 ? (
-            <p style={{ color: '#94A3B8', fontSize: '13px' }}>No engagement data yet.</p>
+            <p style={{ color: '#9FB3C8', fontSize: '13px' }}>No engagement data yet.</p>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
               {days.map(([day, count]) => (
                 <div key={day} style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <span style={{ color: '#94A3B8', fontSize: '12px', width: '80px', flexShrink: 0 }}>
+                  <span style={{ color: '#9FB3C8', fontSize: '12px', width: '80px', flexShrink: 0 }}>
                     {new Date(day + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
                   </span>
-                  <div style={{ flex: 1, background: '#252540', borderRadius: '4px', height: '20px', overflow: 'hidden' }}>
+                  <div style={{ flex: 1, background: '#20344A', borderRadius: '4px', height: '20px', overflow: 'hidden' }}>
                     <div style={{
                       width: `${(count / maxDayCount) * 100}%`,
                       height: '100%', background: '#10B981', borderRadius: '4px',
@@ -280,24 +280,24 @@ export function EngagementAnalytics() {
         </div>
 
         {/* Category Breakdown */}
-        <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '20px' }}>
-          <h4 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
+        <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '20px' }}>
+          <h4 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
             Engagement by Category
           </h4>
           {sortedCategories.length === 0 ? (
-            <p style={{ color: '#94A3B8', fontSize: '13px' }}>No engagement data yet.</p>
+            <p style={{ color: '#9FB3C8', fontSize: '13px' }}>No engagement data yet.</p>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
               {sortedCategories.map(([cat, count]) => (
                 <div key={cat} style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <span style={{ color: '#94A3B8', fontSize: '12px', width: '110px', flexShrink: 0 }}>{cat}</span>
-                  <div style={{ flex: 1, background: '#252540', borderRadius: '4px', height: '20px', overflow: 'hidden' }}>
+                  <span style={{ color: '#9FB3C8', fontSize: '12px', width: '110px', flexShrink: 0 }}>{cat}</span>
+                  <div style={{ flex: 1, background: '#20344A', borderRadius: '4px', height: '20px', overflow: 'hidden' }}>
                     <div style={{
                       width: `${(count / maxCatCount) * 100}%`,
-                      height: '100%', background: catColors[cat] || '#94A3B8', borderRadius: '4px',
+                      height: '100%', background: catColors[cat] || '#9FB3C8', borderRadius: '4px',
                     }} />
                   </div>
-                  <span style={{ color: catColors[cat] || '#94A3B8', fontSize: '12px', fontWeight: 600, width: '24px', textAlign: 'right' }}>{count}</span>
+                  <span style={{ color: catColors[cat] || '#9FB3C8', fontSize: '12px', fontWeight: 600, width: '24px', textAlign: 'right' }}>{count}</span>
                 </div>
               ))}
             </div>
@@ -306,12 +306,12 @@ export function EngagementAnalytics() {
       </div>
 
       {/* Top Accounts */}
-      <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '20px', marginBottom: '28px' }}>
-        <h4 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
+      <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '20px', marginBottom: '28px' }}>
+        <h4 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
           Top Accounts Engaged
         </h4>
         {topAccounts.length === 0 ? (
-          <p style={{ color: '#94A3B8', fontSize: '13px' }}>Engage with some tweets to see your top accounts.</p>
+          <p style={{ color: '#9FB3C8', fontSize: '13px' }}>Engage with some tweets to see your top accounts.</p>
         ) : (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: '10px' }}>
             {topAccounts.map((t, i) => (
@@ -322,23 +322,23 @@ export function EngagementAnalytics() {
                 rel="noopener noreferrer"
                 style={{
                   display: 'flex', alignItems: 'center', gap: '10px',
-                  padding: '10px 14px', background: '#252540', borderRadius: '8px',
+                  padding: '10px 14px', background: '#20344A', borderRadius: '8px',
                   textDecoration: 'none', transition: 'background 0.15s',
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.background = '#303050'}
-                onMouseLeave={(e) => e.currentTarget.style.background = '#252540'}
+                onMouseEnter={(e) => e.currentTarget.style.background = '#2C4560'}
+                onMouseLeave={(e) => e.currentTarget.style.background = '#20344A'}
               >
                 <span style={{
-                  color: i < 3 ? '#F59E0B' : '#94A3B8',
+                  color: i < 3 ? '#F59E0B' : '#9FB3C8',
                   fontSize: '14px', fontWeight: 700, width: '24px',
                 }}>
                   #{i + 1}
                 </span>
                 <div style={{ flex: 1, minWidth: 0 }}>
-                  <p style={{ color: '#F1F5F9', fontSize: '13px', fontWeight: 600, margin: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  <p style={{ color: '#EDF3F9', fontSize: '13px', fontWeight: 600, margin: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                     {t.author_name}
                   </p>
-                  <p style={{ color: '#94A3B8', fontSize: '11px', margin: '2px 0 0' }}>
+                  <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '2px 0 0' }}>
                     @{t.author_username}
                   </p>
                 </div>
@@ -352,12 +352,12 @@ export function EngagementAnalytics() {
       </div>
 
       {/* Recent Engagement History */}
-      <div style={{ background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px', padding: '20px' }}>
-        <h4 style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
+      <div style={{ background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px', padding: '20px' }}>
+        <h4 style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: '0 0 16px' }}>
           Recent Engagement History
         </h4>
         {engaged.length === 0 ? (
-          <p style={{ color: '#94A3B8', fontSize: '13px' }}>No engagements yet.</p>
+          <p style={{ color: '#9FB3C8', fontSize: '13px' }}>No engagements yet.</p>
         ) : (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
             {engaged.slice(0, 20).map((t) => (
@@ -372,17 +372,17 @@ export function EngagementAnalytics() {
                   textDecoration: 'none', background: 'transparent',
                   transition: 'background 0.15s',
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.background = '#252540'}
+                onMouseEnter={(e) => e.currentTarget.style.background = '#20344A'}
                 onMouseLeave={(e) => e.currentTarget.style.background = 'transparent'}
               >
                 <span style={{ color: '#10B981', fontSize: '10px' }}>●</span>
-                <span style={{ color: '#94A3B8', fontSize: '11px', width: '70px', flexShrink: 0 }}>
+                <span style={{ color: '#9FB3C8', fontSize: '11px', width: '70px', flexShrink: 0 }}>
                   {t.created_at ? new Date(t.created_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : ''}
                 </span>
-                <span style={{ color: '#F1F5F9', fontSize: '12px', fontWeight: 600, width: '120px', flexShrink: 0 }}>
+                <span style={{ color: '#EDF3F9', fontSize: '12px', fontWeight: 600, width: '120px', flexShrink: 0 }}>
                   @{t.author_username}
                 </span>
-                <span style={{ color: '#94A3B8', fontSize: '12px', flex: 1, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                <span style={{ color: '#9FB3C8', fontSize: '12px', flex: 1, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                   {t.tweet_text?.substring(0, 80)}...
                 </span>
                 <span style={{ color: '#06B6D4', fontSize: '11px', flexShrink: 0 }}>

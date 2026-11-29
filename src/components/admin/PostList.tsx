@@ -48,10 +48,10 @@ export function PostList({ posts, onUpdate, onSkip, onRetry, onPostNow }: Props)
             onClick={() => setFilter(f)}
             style={{
               padding: '8px 16px',
-              background: filter === f ? '#7C3AED' : '#252540',
+              background: filter === f ? '#6CCBEA' : '#20344A',
               border: 'none',
               borderRadius: '8px',
-              color: filter === f ? '#fff' : '#94A3B8',
+              color: filter === f ? '#061423' : '#9FB3C8',
               fontSize: '13px',
               fontWeight: 600,
               cursor: 'pointer',
@@ -72,8 +72,8 @@ export function PostList({ posts, onUpdate, onSkip, onRetry, onPostNow }: Props)
               key={post.id}
               onClick={() => setEditingPost(post)}
               style={{
-                background: '#1A1A2E',
-                border: `1px solid ${isToday ? '#7C3AED' : '#252540'}`,
+                background: '#101E2E',
+                border: `1px solid ${isToday ? '#6CCBEA' : '#20344A'}`,
                 borderRadius: '12px',
                 padding: '14px 18px',
                 display: 'flex',
@@ -82,8 +82,8 @@ export function PostList({ posts, onUpdate, onSkip, onRetry, onPostNow }: Props)
                 cursor: 'pointer',
                 transition: 'border-color 0.2s',
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.borderColor = '#7C3AED')}
-              onMouseLeave={(e) => (e.currentTarget.style.borderColor = isToday ? '#7C3AED' : '#252540')}
+              onMouseEnter={(e) => (e.currentTarget.style.borderColor = '#6CCBEA')}
+              onMouseLeave={(e) => (e.currentTarget.style.borderColor = isToday ? '#6CCBEA' : '#20344A')}
             >
               {/* Image thumbnail */}
               {post.image_path ? (
@@ -98,25 +98,25 @@ export function PostList({ posts, onUpdate, onSkip, onRetry, onPostNow }: Props)
               ) : (
                 <div style={{
                   width: '48px', height: '60px', borderRadius: '6px',
-                  background: '#252540', flexShrink: 0,
+                  background: '#20344A', flexShrink: 0,
                 }} />
               )}
 
               {/* Content */}
               <div style={{ flex: 1, minWidth: 0 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '4px' }}>
-                  <span style={{ fontSize: '13px', color: '#94A3B8', fontWeight: 600, whiteSpace: 'nowrap' }}>
+                  <span style={{ fontSize: '13px', color: '#9FB3C8', fontWeight: 600, whiteSpace: 'nowrap' }}>
                     {post.scheduled_date}
-                    {isToday && <span style={{ color: '#7C3AED', marginLeft: '6px' }}>TODAY</span>}
+                    {isToday && <span style={{ color: '#6CCBEA', marginLeft: '6px' }}>TODAY</span>}
                   </span>
                   <span style={{ fontSize: '14px' }}>{TYPE_ICONS[post.post_type] || '📝'}</span>
-                  <span style={{ color: '#94A3B8', fontSize: '12px', textTransform: 'uppercase' }}>
+                  <span style={{ color: '#9FB3C8', fontSize: '12px', textTransform: 'uppercase' }}>
                     {post.post_type}
                   </span>
                   <StatusBadge status={post.status} />
                 </div>
                 <p style={{
-                  color: '#F1F5F9', fontSize: '13px', margin: 0,
+                  color: '#EDF3F9', fontSize: '13px', margin: 0,
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis',
                 }}>
                   {post.x_text?.split('\n')[0] || 'No text'}
@@ -179,7 +179,7 @@ export function PostList({ posts, onUpdate, onSkip, onRetry, onPostNow }: Props)
         })}
 
         {filtered.length === 0 && (
-          <p style={{ color: '#94A3B8', textAlign: 'center', padding: '40px 0' }}>
+          <p style={{ color: '#9FB3C8', textAlign: 'center', padding: '40px 0' }}>
             No posts match this filter.
           </p>
         )}

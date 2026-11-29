@@ -32,30 +32,30 @@ export function LoginForm({ onLogin }: Props) {
   return (
     <div style={{
       minHeight: '100vh',
-      background: '#0F0F1A',
+      background: '#0B1622',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
       fontFamily: 'Inter, system-ui, sans-serif',
     }}>
       <div style={{
-        background: '#1A1A2E',
+        background: '#101E2E',
         borderRadius: '16px',
         padding: '40px',
         width: '100%',
         maxWidth: '400px',
         margin: '0 20px',
-        border: '1px solid #252540',
+        border: '1px solid #20344A',
       }}>
-        <h1 style={{ color: '#7C3AED', fontSize: '24px', fontWeight: 700, margin: '0 0 4px', textAlign: 'center' }}>
+        <h1 style={{ color: '#6CCBEA', fontSize: '24px', fontWeight: 700, margin: '0 0 4px', textAlign: 'center' }}>
           DEPARTURE
         </h1>
-        <p style={{ color: '#94A3B8', fontSize: '14px', margin: '0 0 32px', textAlign: 'center' }}>
+        <p style={{ color: '#9FB3C8', fontSize: '14px', margin: '0 0 32px', textAlign: 'center' }}>
           Marketing Dashboard
         </p>
 
         <form onSubmit={handleSubmit}>
-          <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+          <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
             Email
           </label>
           <input
@@ -67,10 +67,10 @@ export function LoginForm({ onLogin }: Props) {
             style={{
               width: '100%',
               padding: '10px 14px',
-              background: '#0F0F1A',
-              border: '1px solid #252540',
+              background: '#0B1622',
+              border: '1px solid #20344A',
               borderRadius: '8px',
-              color: '#F1F5F9',
+              color: '#EDF3F9',
               fontSize: '14px',
               marginBottom: '16px',
               outline: 'none',
@@ -78,7 +78,7 @@ export function LoginForm({ onLogin }: Props) {
             }}
           />
 
-          <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+          <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
             Password
           </label>
           <input
@@ -90,10 +90,10 @@ export function LoginForm({ onLogin }: Props) {
             style={{
               width: '100%',
               padding: '10px 14px',
-              background: '#0F0F1A',
-              border: '1px solid #252540',
+              background: '#0B1622',
+              border: '1px solid #20344A',
               borderRadius: '8px',
-              color: '#F1F5F9',
+              color: '#EDF3F9',
               fontSize: '14px',
               marginBottom: '24px',
               outline: 'none',
@@ -113,10 +113,10 @@ export function LoginForm({ onLogin }: Props) {
             style={{
               width: '100%',
               padding: '12px',
-              background: loading ? '#4C1D95' : '#7C3AED',
+              background: loading ? '#2B5F78' : '#6CCBEA',
               border: 'none',
               borderRadius: '8px',
-              color: '#fff',
+              color: '#061423',
               fontSize: '14px',
               fontWeight: 600,
               cursor: loading ? 'not-allowed' : 'pointer',

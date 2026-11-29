@@ -47,24 +47,24 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
       zIndex: 1000, padding: '20px',
     }} onClick={onClose}>
       <div style={{
-        background: '#1A1A2E', borderRadius: '16px', padding: '28px',
+        background: '#101E2E', borderRadius: '16px', padding: '28px',
         width: '100%', maxWidth: '700px', maxHeight: '90vh', overflowY: 'auto',
-        border: '1px solid #252540',
+        border: '1px solid #20344A',
       }} onClick={(e) => e.stopPropagation()}>
         {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
           <div>
-            <h2 style={{ color: '#F1F5F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
+            <h2 style={{ color: '#EDF3F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
               Edit Post
             </h2>
-            <p style={{ color: '#94A3B8', fontSize: '13px', margin: '4px 0 0' }}>
+            <p style={{ color: '#9FB3C8', fontSize: '13px', margin: '4px 0 0' }}>
               {post.post_type.toUpperCase()} — {post.scheduled_date}
             </p>
           </div>
           <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
             <StatusBadge status={post.status} />
             <button onClick={onClose} style={{
-              background: 'none', border: 'none', color: '#94A3B8', fontSize: '20px', cursor: 'pointer',
+              background: 'none', border: 'none', color: '#9FB3C8', fontSize: '20px', cursor: 'pointer',
             }}>✕</button>
           </div>
         </div>
@@ -75,14 +75,14 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
             <img
               src={imageUrl}
               alt="Post image"
-              style={{ maxWidth: '200px', maxHeight: '250px', borderRadius: '8px', border: '1px solid #252540' }}
+              style={{ maxWidth: '200px', maxHeight: '250px', borderRadius: '8px', border: '1px solid #20344A' }}
             />
-            <p style={{ color: '#94A3B8', fontSize: '11px', marginTop: '6px' }}>{post.image_path}</p>
+            <p style={{ color: '#9FB3C8', fontSize: '11px', marginTop: '6px' }}>{post.image_path}</p>
           </div>
         )}
 
         {/* Date */}
-        <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+        <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
           Scheduled Date
         </label>
         <input
@@ -91,14 +91,14 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
           onChange={(e) => setDate(e.target.value)}
           disabled={post.status === 'posted'}
           style={{
-            width: '100%', padding: '10px 14px', background: '#0F0F1A',
-            border: '1px solid #252540', borderRadius: '8px', color: '#F1F5F9',
+            width: '100%', padding: '10px 14px', background: '#0B1622',
+            border: '1px solid #20344A', borderRadius: '8px', color: '#EDF3F9',
             fontSize: '14px', marginBottom: '16px', boxSizing: 'border-box',
           }}
         />
 
         {/* X Text */}
-        <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+        <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
           X (Twitter) — {xText.length}/280
         </label>
         <textarea
@@ -107,16 +107,16 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
           disabled={post.status === 'posted'}
           rows={5}
           style={{
-            width: '100%', padding: '10px 14px', background: '#0F0F1A',
-            border: `1px solid ${xText.length > 280 ? '#EF4444' : '#252540'}`,
-            borderRadius: '8px', color: '#F1F5F9', fontSize: '14px',
+            width: '100%', padding: '10px 14px', background: '#0B1622',
+            border: `1px solid ${xText.length > 280 ? '#EF4444' : '#20344A'}`,
+            borderRadius: '8px', color: '#EDF3F9', fontSize: '14px',
             marginBottom: '16px', resize: 'vertical', fontFamily: 'Inter, system-ui, sans-serif',
             boxSizing: 'border-box',
           }}
         />
 
         {/* IG Text */}
-        <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+        <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
           Instagram — {igText.length}/2200
         </label>
         <textarea
@@ -125,16 +125,16 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
           disabled={post.status === 'posted'}
           rows={6}
           style={{
-            width: '100%', padding: '10px 14px', background: '#0F0F1A',
-            border: `1px solid ${igText.length > 2200 ? '#EF4444' : '#252540'}`,
-            borderRadius: '8px', color: '#F1F5F9', fontSize: '14px',
+            width: '100%', padding: '10px 14px', background: '#0B1622',
+            border: `1px solid ${igText.length > 2200 ? '#EF4444' : '#20344A'}`,
+            borderRadius: '8px', color: '#EDF3F9', fontSize: '14px',
             marginBottom: '16px', resize: 'vertical', fontFamily: 'Inter, system-ui, sans-serif',
             boxSizing: 'border-box',
           }}
         />
 
         {/* FB Text */}
-        <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+        <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
           Facebook — {fbText.length} chars
         </label>
         <textarea
@@ -143,9 +143,9 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
           disabled={post.status === 'posted'}
           rows={6}
           style={{
-            width: '100%', padding: '10px 14px', background: '#0F0F1A',
-            border: '1px solid #252540',
-            borderRadius: '8px', color: '#F1F5F9', fontSize: '14px',
+            width: '100%', padding: '10px 14px', background: '#0B1622',
+            border: '1px solid #20344A',
+            borderRadius: '8px', color: '#EDF3F9', fontSize: '14px',
             marginBottom: '16px', resize: 'vertical', fontFamily: 'Inter, system-ui, sans-serif',
             boxSizing: 'border-box',
           }}
@@ -160,7 +160,7 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
             <p style={{ color: '#EF4444', fontSize: '13px', margin: 0 }}>
               Error: {post.error_message}
             </p>
-            <p style={{ color: '#94A3B8', fontSize: '12px', margin: '4px 0 0' }}>
+            <p style={{ color: '#9FB3C8', fontSize: '12px', margin: '4px 0 0' }}>
               Retry count: {post.retry_count}
             </p>
           </div>
@@ -170,8 +170,8 @@ export function PostEditor({ post, onSave, onSkip, onRetry, onClose }: Props) {
         <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
           {post.status !== 'posted' && (
             <button onClick={handleSave} disabled={saving} style={{
-              padding: '10px 20px', background: '#7C3AED', border: 'none',
-              borderRadius: '8px', color: '#fff', fontSize: '14px', fontWeight: 600,
+              padding: '10px 20px', background: '#6CCBEA', border: 'none',
+              borderRadius: '8px', color: '#061423', fontSize: '14px', fontWeight: 600,
               cursor: 'pointer', flex: 1,
             }}>
               {saving ? 'Saving...' : 'Save Changes'}

@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import PhoneMockup from '../components/PhoneMockup.astro';
 ---
 
-<Layout title="Features | Departure: Fitness Quest" description="Departure logs more than 300 exercises in 12 categories and finds your personal records for you. Your workouts earn XP to climb 24 ranks, power a team in monster battles, and unlock daily challenges and gear. The core game is free." ogImage="/social/equipment.jpg">
+<Layout title="Features | Departure: Fitness Quest" description="Departure logs more than 300 exercises in 12 categories and finds your personal records for you. Your workouts earn XP to climb 24 ranks, power a team in monster battles, and unlock daily challenges and gear. The core game is free.">
   <!-- Hero -->
   <section class="pt-16 pb-12 lg:pt-24 lg:pb-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
@@ -60,8 +60,8 @@ import PhoneMockup from '../components/PhoneMockup.astro';
           </div>
         </div>
         <div class="flex justify-center gap-4">
-          <PhoneMockup src="/screenshots/training-log.png" alt="Training calendar and workout log" class="max-w-[250px]" />
-          <PhoneMockup src="/screenshots/workout-log.png" alt="Logging a workout with exercises" class="max-w-[250px] hidden sm:block mt-8" />
+          <PhoneMockup src="/screenshots/train.png" alt="Training calendar and workout log" class="max-w-[250px]" />
+          <PhoneMockup src="/screenshots/log-workout.png" alt="Logging a workout with exercises" class="max-w-[250px] hidden sm:block mt-8" />
         </div>
       </div>
     </div>
@@ -72,7 +72,7 @@ import PhoneMockup from '../components/PhoneMockup.astro';
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div class="flex justify-center order-2 lg:order-1">
-          <PhoneMockup src="/screenshots/equipment.png" alt="Equipment screen where you dress your character in gear" class="max-w-[280px]" />
+          <PhoneMockup src="/screenshots/equip.png" alt="Equipment screen where you dress your character in gear" class="max-w-[280px]" />
         </div>
         <div class="order-1 lg:order-2">
           <span class="text-gold text-sm font-semibold uppercase tracking-wider">Training Methods</span>
@@ -127,7 +127,7 @@ import PhoneMockup from '../components/PhoneMockup.astro';
         <div class="flex flex-wrap justify-center gap-3">
           {["Recruit", "Warrior", "Gladiator", "Knight", "Champion", "Warlord", "Conqueror", "Legend"].map((rank, i) => (
             <div class="bg-surface border border-surface-light/50 rounded-full px-4 py-2 flex items-center gap-2">
-              <span class="text-sm font-semibold" style={`color: ${['#94A3B8', '#10B981', '#06B6D4', '#A78BFA', '#F59E0B', '#EF4444', '#F97316', '#FFD700'][i]}`}>{rank}</span>
+              <span class="text-sm font-semibold" style={`color: ${['#9FB3C8', '#10B981', '#6CCBEA', '#EAF8FF', '#F59E0B', '#EF4444', '#F97316', '#FFD700'][i]}`}>{rank}</span>
             </div>
           ))}
         </div>
@@ -163,7 +163,7 @@ import PhoneMockup from '../components/PhoneMockup.astro';
           </ul>
         </div>
         <div class="flex justify-center">
-          <PhoneMockup src="/screenshots/transformation.png" alt="AI body transformation feature" class="max-w-[280px]" />
+          <PhoneMockup src="/screenshots/future-self.png" alt="Future Self screen showing a photo from today above an AI image of the goal physique" class="max-w-[280px]" />
         </div>
       </div>
     </div>
@@ -174,8 +174,8 @@ import PhoneMockup from '../components/PhoneMockup.astro';
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div class="flex justify-center gap-4">
-          <PhoneMockup src="/screenshots/team-journey.png" alt="Team journey map showing the monsters in order" class="max-w-[240px]" />
-          <PhoneMockup src="/screenshots/team-stats.png" alt="Team stats and roster" class="max-w-[240px] hidden sm:block mt-8" />
+          <PhoneMockup src="/screenshots/team-warpath.png" alt="Team Warpath map showing the monsters in order" class="max-w-[240px]" />
+          <PhoneMockup src="/screenshots/battles.png" alt="Two battle scenes, one against the Ancient Red Dragon and one against the Howling Man" class="max-w-[240px] hidden sm:block mt-8" />
         </div>
         <div>
           <span class="text-red text-sm font-semibold uppercase tracking-wider">Team Arena</span>
@@ -214,8 +214,8 @@ import PhoneMockup from '../components/PhoneMockup.astro';
           <p class="text-text-muted mb-6">Each day and each week, the app offers a challenge workout matched to your training. Finish it to earn bonus XP, coins and a short boost to your stats that makes your character stronger in battle.</p>
         </div>
         <div class="flex justify-center gap-4">
-          <PhoneMockup src="/screenshots/challenges.png" alt="Daily and weekly challenges" class="max-w-[250px]" />
-          <PhoneMockup src="/screenshots/banners.png" alt="Team banners a team can choose from" class="max-w-[250px] hidden sm:block mt-8" />
+          <PhoneMockup src="/screenshots/arena.png" alt="Arena screen with the Training Grounds, Skirmish, Monster Ambush and Warpath" class="max-w-[250px]" />
+          <PhoneMockup src="/screenshots/ranks.png" alt="The list of ranks, starting from Recruit" class="max-w-[250px] hidden sm:block mt-8" />
         </div>
       </div>
     </div>
@@ -226,7 +226,7 @@ import PhoneMockup from '../components/PhoneMockup.astro';
     <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
       <h2 class="text-3xl font-bold mb-4">Start your quest today.</h2>
       <p class="text-text-muted text-lg mb-8">Departure is free to download and play, and it has no ads.</p>
-      <a href="https://apps.apple.com/app/id6761634387" target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-primary hover:bg-primary-light text-white px-8 py-4 rounded-xl font-semibold transition-colors text-lg">
+      <a href="https://apps.apple.com/app/id6761634387" target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-primary hover:bg-primary-light text-on-primary px-8 py-4 rounded-xl font-semibold transition-colors text-lg">
             Download Free on iPhone
           </a>
     </div>

@@ -1,7 +1,7 @@
 import React from 'react';
 
 const STATUS_STYLES: Record<string, { bg: string; text: string; label: string }> = {
-  upcoming: { bg: '#7C3AED33', text: '#A78BFA', label: 'Upcoming' },
+  upcoming: { bg: '#6CCBEA33', text: '#A9E2F5', label: 'Upcoming' },
   posted: { bg: '#10B98133', text: '#10B981', label: 'Posted' },
   skipped: { bg: '#F59E0B33', text: '#F59E0B', label: 'Skipped' },
   failed: { bg: '#EF444433', text: '#EF4444', label: 'Failed' },

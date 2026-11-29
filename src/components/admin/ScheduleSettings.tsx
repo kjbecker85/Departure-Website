@@ -44,7 +44,7 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
 
   return (
     <div style={{ maxWidth: '500px' }}>
-      <h3 style={{ color: '#F1F5F9', fontSize: '18px', fontWeight: 600, margin: '0 0 24px' }}>
+      <h3 style={{ color: '#EDF3F9', fontSize: '18px', fontWeight: 600, margin: '0 0 24px' }}>
         Posting Schedule
       </h3>
 
@@ -56,10 +56,10 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
         display: 'flex', justifyContent: 'space-between', alignItems: 'center',
       }}>
         <div>
-          <p style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600, margin: 0 }}>
+          <p style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600, margin: 0 }}>
             {paused ? 'Posting is PAUSED' : 'Posting is ACTIVE'}
           </p>
-          <p style={{ color: '#94A3B8', fontSize: '12px', margin: '4px 0 0' }}>
+          <p style={{ color: '#9FB3C8', fontSize: '12px', margin: '4px 0 0' }}>
             {paused ? 'No posts will be sent until resumed' : 'Posts will be sent on schedule'}
           </p>
         </div>
@@ -77,7 +77,7 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
       </div>
 
       {/* Posting time */}
-      <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
+      <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '6px' }}>
         Daily posting time (EST)
       </label>
       <input
@@ -85,14 +85,14 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
         value={time}
         onChange={(e) => setTime(e.target.value)}
         style={{
-          width: '100%', padding: '10px 14px', background: '#0F0F1A',
-          border: '1px solid #252540', borderRadius: '8px', color: '#F1F5F9',
+          width: '100%', padding: '10px 14px', background: '#0B1622',
+          border: '1px solid #20344A', borderRadius: '8px', color: '#EDF3F9',
           fontSize: '14px', marginBottom: '20px', boxSizing: 'border-box',
         }}
       />
 
       {/* Frequency */}
-      <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '8px' }}>
+      <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '8px' }}>
         Frequency
       </label>
       <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
@@ -102,9 +102,9 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
             onClick={() => setFrequency(f)}
             style={{
               padding: '8px 20px',
-              background: frequency === f ? '#7C3AED' : '#252540',
+              background: frequency === f ? '#6CCBEA' : '#20344A',
               border: 'none', borderRadius: '8px',
-              color: frequency === f ? '#fff' : '#94A3B8',
+              color: frequency === f ? '#061423' : '#9FB3C8',
               fontSize: '13px', fontWeight: 600, cursor: 'pointer',
               textTransform: 'capitalize',
             }}
@@ -117,7 +117,7 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
       {/* Custom days */}
       {frequency === 'custom' && (
         <div style={{ marginBottom: '20px' }}>
-          <label style={{ color: '#94A3B8', fontSize: '13px', display: 'block', marginBottom: '8px' }}>
+          <label style={{ color: '#9FB3C8', fontSize: '13px', display: 'block', marginBottom: '8px' }}>
             Post on these days
           </label>
           <div style={{ display: 'flex', gap: '6px' }}>
@@ -127,9 +127,9 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
                 onClick={() => toggleDay(i)}
                 style={{
                   width: '48px', height: '40px',
-                  background: customDays.includes(i) ? '#7C3AED' : '#252540',
+                  background: customDays.includes(i) ? '#6CCBEA' : '#20344A',
                   border: 'none', borderRadius: '8px',
-                  color: customDays.includes(i) ? '#fff' : '#94A3B8',
+                  color: customDays.includes(i) ? '#061423' : '#9FB3C8',
                   fontSize: '12px', fontWeight: 600, cursor: 'pointer',
                 }}
               >
@@ -145,8 +145,8 @@ export function ScheduleSettings({ schedule, onUpdate }: Props) {
         onClick={handleSave}
         disabled={saving}
         style={{
-          padding: '12px 32px', background: '#7C3AED', border: 'none',
-          borderRadius: '8px', color: '#fff', fontSize: '14px',
+          padding: '12px 32px', background: '#6CCBEA', border: 'none',
+          borderRadius: '8px', color: '#061423', fontSize: '14px',
           fontWeight: 600, cursor: 'pointer',
         }}
       >

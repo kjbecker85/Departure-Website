@@ -23,9 +23,9 @@ interface Target {
 }
 
 const STATUS_COLORS: Record<string, { bg: string; text: string }> = {
-  new: { bg: '#7C3AED33', text: '#A78BFA' },
+  new: { bg: '#6CCBEA33', text: '#A9E2F5' },
   engaged: { bg: '#10B98133', text: '#10B981' },
-  skipped: { bg: '#94A3B833', text: '#94A3B8' },
+  skipped: { bg: '#9FB3C833', text: '#9FB3C8' },
 };
 
 export function EngagementDigest() {
@@ -110,7 +110,7 @@ export function EngagementDigest() {
     setRefreshing(false);
   }
 
-  if (loading) return <p style={{ color: '#94A3B8' }}>Loading engagement targets...</p>;
+  if (loading) return <p style={{ color: '#9FB3C8' }}>Loading engagement targets...</p>;
 
   return (
     <div>
@@ -124,9 +124,9 @@ export function EngagementDigest() {
             key={key}
             onClick={() => setSubView(key)}
             style={{
-              padding: '8px 18px', background: subView === key ? '#7C3AED' : '#252540',
+              padding: '8px 18px', background: subView === key ? '#6CCBEA' : '#20344A',
               border: 'none', borderRadius: '8px',
-              color: subView === key ? '#fff' : '#94A3B8',
+              color: subView === key ? '#061423' : '#9FB3C8',
               fontSize: '13px', fontWeight: 600, cursor: 'pointer',
             }}
           >
@@ -138,8 +138,8 @@ export function EngagementDigest() {
           onClick={reloadTargets}
           disabled={reloading}
           style={{
-            padding: '8px 18px', background: '#252540', border: '1px solid #7C3AED44',
-            borderRadius: '8px', color: '#A78BFA',
+            padding: '8px 18px', background: '#20344A', border: '1px solid #6CCBEA44',
+            borderRadius: '8px', color: '#A9E2F5',
             fontSize: '13px', fontWeight: 600, cursor: 'pointer', marginRight: '6px',
           }}
         >
@@ -162,27 +162,27 @@ export function EngagementDigest() {
 
       {subView === 'digest' && <div>
       <div style={{ marginBottom: '20px' }}>
-        <h3 style={{ color: '#F1F5F9', fontSize: '18px', fontWeight: 600, margin: '0 0 4px' }}>
+        <h3 style={{ color: '#EDF3F9', fontSize: '18px', fontWeight: 600, margin: '0 0 4px' }}>
           Daily Engagement Digest
         </h3>
-        <p style={{ color: '#94A3B8', fontSize: '13px', margin: '0 0 16px' }}>
+        <p style={{ color: '#9FB3C8', fontSize: '13px', margin: '0 0 16px' }}>
           People talking about fitness apps, RPGs, and gamified workouts. Reply to these for organic growth.
           Spend 5 minutes.
         </p>
 
         {/* Stats */}
         <div style={{ display: 'flex', gap: '12px', marginBottom: '16px' }}>
-          <div style={{ background: '#7C3AED22', borderRadius: '8px', padding: '8px 16px' }}>
-            <span style={{ color: '#A78BFA', fontSize: '20px', fontWeight: 700 }}>{newCount}</span>
-            <span style={{ color: '#94A3B8', fontSize: '12px', marginLeft: '6px' }}>new</span>
+          <div style={{ background: '#6CCBEA22', borderRadius: '8px', padding: '8px 16px' }}>
+            <span style={{ color: '#A9E2F5', fontSize: '20px', fontWeight: 700 }}>{newCount}</span>
+            <span style={{ color: '#9FB3C8', fontSize: '12px', marginLeft: '6px' }}>new</span>
           </div>
           <div style={{ background: '#10B98122', borderRadius: '8px', padding: '8px 16px' }}>
             <span style={{ color: '#10B981', fontSize: '20px', fontWeight: 700 }}>{engagedTodayCount}</span>
-            <span style={{ color: '#94A3B8', fontSize: '12px', marginLeft: '6px' }}>engaged today</span>
+            <span style={{ color: '#9FB3C8', fontSize: '12px', marginLeft: '6px' }}>engaged today</span>
           </div>
           <div style={{ background: '#06B6D422', borderRadius: '8px', padding: '8px 16px' }}>
             <span style={{ color: '#06B6D4', fontSize: '20px', fontWeight: 700 }}>{totalEngagedCount}</span>
-            <span style={{ color: '#94A3B8', fontSize: '12px', marginLeft: '6px' }}>total engaged</span>
+            <span style={{ color: '#9FB3C8', fontSize: '12px', marginLeft: '6px' }}>total engaged</span>
           </div>
         </div>
 
@@ -194,9 +194,9 @@ export function EngagementDigest() {
               onClick={() => setFilter(f)}
               style={{
                 padding: '6px 14px',
-                background: filter === f ? '#7C3AED' : '#252540',
+                background: filter === f ? '#6CCBEA' : '#20344A',
                 border: 'none', borderRadius: '6px',
-                color: filter === f ? '#fff' : '#94A3B8',
+                color: filter === f ? '#061423' : '#9FB3C8',
                 fontSize: '12px', fontWeight: 600, cursor: 'pointer',
                 textTransform: 'capitalize',
               }}
@@ -215,20 +215,20 @@ export function EngagementDigest() {
             <div
               key={target.id}
               style={{
-                background: '#1A1A2E', border: '1px solid #252540', borderRadius: '12px',
+                background: '#101E2E', border: '1px solid #20344A', borderRadius: '12px',
                 padding: '16px',
               }}
             >
               {/* Author info */}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '8px' }}>
                 <div>
-                  <span style={{ color: '#F1F5F9', fontSize: '14px', fontWeight: 600 }}>
+                  <span style={{ color: '#EDF3F9', fontSize: '14px', fontWeight: 600 }}>
                     {target.author_name}
                   </span>
-                  <span style={{ color: '#94A3B8', fontSize: '13px', marginLeft: '8px' }}>
+                  <span style={{ color: '#9FB3C8', fontSize: '13px', marginLeft: '8px' }}>
                     @{target.author_username}
                   </span>
-                  <span style={{ color: '#94A3B8', fontSize: '12px', marginLeft: '8px' }}>
+                  <span style={{ color: '#9FB3C8', fontSize: '12px', marginLeft: '8px' }}>
                     {target.author_followers.toLocaleString()} followers
                   </span>
                 </div>
@@ -242,16 +242,16 @@ export function EngagementDigest() {
               </div>
 
               {/* Tweet text */}
-              <p style={{ color: '#F1F5F9', fontSize: '13px', margin: '0 0 10px', lineHeight: '1.5' }}>
+              <p style={{ color: '#EDF3F9', fontSize: '13px', margin: '0 0 10px', lineHeight: '1.5' }}>
                 {target.tweet_text}
               </p>
 
               {/* Metrics */}
               <div style={{ display: 'flex', gap: '16px', marginBottom: '10px' }}>
-                <span style={{ color: '#94A3B8', fontSize: '12px' }}>❤️ {target.likes}</span>
-                <span style={{ color: '#94A3B8', fontSize: '12px' }}>🔁 {target.retweets}</span>
-                <span style={{ color: '#94A3B8', fontSize: '12px' }}>💬 {target.replies}</span>
-                <span style={{ color: '#94A3B8', fontSize: '11px' }}>
+                <span style={{ color: '#9FB3C8', fontSize: '12px' }}>❤️ {target.likes}</span>
+                <span style={{ color: '#9FB3C8', fontSize: '12px' }}>🔁 {target.retweets}</span>
+                <span style={{ color: '#9FB3C8', fontSize: '12px' }}>💬 {target.replies}</span>
+                <span style={{ color: '#9FB3C8', fontSize: '11px' }}>
                   {target.tweeted_at ? new Date(target.tweeted_at).toLocaleDateString() : ''}
                 </span>
               </div>
@@ -259,11 +259,11 @@ export function EngagementDigest() {
               {/* Suggested reply */}
               {target.suggested_reply && (
                 <div style={{
-                  background: '#0F0F1A', border: '1px solid #252540', borderRadius: '8px',
+                  background: '#0B1622', border: '1px solid #20344A', borderRadius: '8px',
                   padding: '10px 14px', marginBottom: '10px',
                 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
-                    <span style={{ color: '#A78BFA', fontSize: '11px', fontWeight: 600, textTransform: 'uppercase' }}>
+                    <span style={{ color: '#A9E2F5', fontSize: '11px', fontWeight: 600, textTransform: 'uppercase' }}>
                       Suggested Reply
                     </span>
                     <button
@@ -274,8 +274,8 @@ export function EngagementDigest() {
                       }}
                       id={`copy-${target.id}`}
                       style={{
-                        padding: '3px 10px', background: '#252540', border: 'none',
-                        borderRadius: '4px', color: '#A78BFA', fontSize: '11px',
+                        padding: '3px 10px', background: '#20344A', border: 'none',
+                        borderRadius: '4px', color: '#A9E2F5', fontSize: '11px',
                         cursor: 'pointer', fontWeight: 600,
                       }}
                     >
@@ -283,7 +283,7 @@ export function EngagementDigest() {
                     </button>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
-                    <p style={{ color: '#F1F5F9', fontSize: '12px', margin: 0, lineHeight: '1.5', flex: 1 }}>
+                    <p style={{ color: '#EDF3F9', fontSize: '12px', margin: 0, lineHeight: '1.5', flex: 1 }}>
                       {target.suggested_reply}
                     </p>
                     {target.suggested_image && (
@@ -291,7 +291,7 @@ export function EngagementDigest() {
                         <img
                           src={`https://departure.engagequalia.com/${target.suggested_image}`}
                           alt="Attach this"
-                          style={{ width: '80px', height: '100px', borderRadius: '6px', objectFit: 'cover', border: '1px solid #252540' }}
+                          style={{ width: '80px', height: '100px', borderRadius: '6px', objectFit: 'cover', border: '1px solid #20344A' }}
                         />
                         <a
                           href={`https://departure.engagequalia.com/${target.suggested_image}`}
@@ -318,8 +318,8 @@ export function EngagementDigest() {
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
-                    padding: '6px 14px', background: '#7C3AED', border: 'none',
-                    borderRadius: '6px', color: '#fff', fontSize: '12px', fontWeight: 600,
+                    padding: '6px 14px', background: '#6CCBEA', border: 'none',
+                    borderRadius: '6px', color: '#061423', fontSize: '12px', fontWeight: 600,
                     textDecoration: 'none', cursor: 'pointer',
                   }}
                 >
@@ -350,8 +350,8 @@ export function EngagementDigest() {
                     <button
                       onClick={() => markAs(target.id, 'skipped')}
                       style={{
-                        padding: '6px 14px', background: '#252540', border: 'none',
-                        borderRadius: '6px', color: '#94A3B8', fontSize: '12px',
+                        padding: '6px 14px', background: '#20344A', border: 'none',
+                        borderRadius: '6px', color: '#9FB3C8', fontSize: '12px',
                         cursor: 'pointer',
                       }}
                     >
@@ -365,7 +365,7 @@ export function EngagementDigest() {
         })}
 
         {filtered.length === 0 && (
-          <p style={{ color: '#94A3B8', textAlign: 'center', padding: '40px 0' }}>
+          <p style={{ color: '#9FB3C8', textAlign: 'center', padding: '40px 0' }}>
             {filter === 'new' ? 'All caught up! Check back tomorrow.' : 'No targets match this filter.'}
           </p>
         )}

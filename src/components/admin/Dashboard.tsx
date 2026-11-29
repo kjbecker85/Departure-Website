@@ -32,11 +32,11 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
   if (loading) {
     return (
       <div style={{
-        minHeight: '100vh', background: '#0F0F1A',
+        minHeight: '100vh', background: '#0B1622',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
         fontFamily: 'Inter, system-ui, sans-serif',
       }}>
-        <p style={{ color: '#94A3B8', fontSize: '16px' }}>Loading dashboard...</p>
+        <p style={{ color: '#9FB3C8', fontSize: '16px' }}>Loading dashboard...</p>
       </div>
     );
   }
@@ -45,14 +45,14 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
 
   return (
     <div style={{
-      minHeight: '100vh', background: '#0F0F1A',
+      minHeight: '100vh', background: '#0B1622',
       fontFamily: 'Inter, system-ui, sans-serif',
       display: 'flex',
     }}>
       {/* Sidebar */}
       <div style={{
         width: sidebarW, minHeight: '100vh',
-        background: '#1A1A2E', borderRight: '1px solid #252540',
+        background: '#101E2E', borderRight: '1px solid #20344A',
         display: 'flex', flexDirection: 'column',
         transition: 'width 0.2s',
         flexShrink: 0,
@@ -62,19 +62,19 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
         {/* Logo */}
         <div style={{
           padding: sidebarCollapsed ? '20px 12px' : '20px 20px',
-          borderBottom: '1px solid #252540',
+          borderBottom: '1px solid #20344A',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         }}>
           {!sidebarCollapsed && (
             <div>
-              <h1 style={{ color: '#7C3AED', fontSize: '18px', fontWeight: 700, margin: 0 }}>DEPARTURE</h1>
-              <p style={{ color: '#94A3B8', fontSize: '10px', margin: '2px 0 0', textTransform: 'uppercase', letterSpacing: '1px' }}>Marketing</p>
+              <h1 style={{ color: '#6CCBEA', fontSize: '18px', fontWeight: 700, margin: 0 }}>DEPARTURE</h1>
+              <p style={{ color: '#9FB3C8', fontSize: '10px', margin: '2px 0 0', textTransform: 'uppercase', letterSpacing: '1px' }}>Marketing</p>
             </div>
           )}
           <button
             onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
             style={{
-              background: 'none', border: 'none', color: '#94A3B8',
+              background: 'none', border: 'none', color: '#9FB3C8',
               cursor: 'pointer', fontSize: '16px', padding: '4px',
             }}
           >
@@ -93,10 +93,10 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
                 style={{
                   width: '100%',
                   padding: sidebarCollapsed ? '12px 0' : '10px 14px',
-                  background: active ? '#7C3AED22' : 'transparent',
+                  background: active ? '#6CCBEA22' : 'transparent',
                   border: 'none',
                   borderRadius: '8px',
-                  color: active ? '#A78BFA' : '#94A3B8',
+                  color: active ? '#A9E2F5' : '#9FB3C8',
                   fontSize: '14px',
                   fontWeight: active ? 600 : 400,
                   cursor: 'pointer',
@@ -106,7 +106,7 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
                   marginBottom: '4px',
                   textAlign: 'left',
                   justifyContent: sidebarCollapsed ? 'center' : 'flex-start',
-                  borderLeft: active ? '3px solid #7C3AED' : '3px solid transparent',
+                  borderLeft: active ? '3px solid #6CCBEA' : '3px solid transparent',
                   transition: 'all 0.15s',
                 }}
                 title={sidebarCollapsed ? label : undefined}
@@ -121,10 +121,10 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
         {/* User info at bottom */}
         <div style={{
           padding: sidebarCollapsed ? '12px 8px' : '16px 20px',
-          borderTop: '1px solid #252540',
+          borderTop: '1px solid #20344A',
         }}>
           {!sidebarCollapsed && (
-            <p style={{ color: '#94A3B8', fontSize: '11px', margin: '0 0 8px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+            <p style={{ color: '#9FB3C8', fontSize: '11px', margin: '0 0 8px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
               {userEmail}
             </p>
           )}
@@ -132,8 +132,8 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
             onClick={onSignOut}
             style={{
               width: '100%',
-              padding: '8px 12px', background: '#252540', border: 'none',
-              borderRadius: '6px', color: '#94A3B8', fontSize: '12px',
+              padding: '8px 12px', background: '#20344A', border: 'none',
+              borderRadius: '6px', color: '#9FB3C8', fontSize: '12px',
               cursor: 'pointer', fontWeight: 500,
             }}
           >
@@ -149,25 +149,25 @@ export function Dashboard({ userEmail, onSignOut }: Props) {
       }}>
         {/* Top bar with stats */}
         <div style={{
-          background: '#1A1A2E', borderBottom: '1px solid #252540',
+          background: '#101E2E', borderBottom: '1px solid #20344A',
           padding: '16px 28px',
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           position: 'sticky', top: 0, zIndex: 100,
         }}>
-          <h2 style={{ color: '#F1F5F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
+          <h2 style={{ color: '#EDF3F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
             {NAV_ITEMS.find((n) => n.key === view)?.icon}{' '}
             {NAV_ITEMS.find((n) => n.key === view)?.label}
           </h2>
           <div style={{ display: 'flex', gap: '16px' }}>
             {[
-              { label: 'Upcoming', value: upcoming, color: '#7C3AED' },
+              { label: 'Upcoming', value: upcoming, color: '#6CCBEA' },
               { label: 'Posted', value: posted, color: '#10B981' },
               { label: 'Failed', value: failed, color: '#EF4444' },
               { label: 'Skipped', value: skipped, color: '#F59E0B' },
             ].map(({ label, value, color }) => (
               <div key={label} style={{ textAlign: 'center' }}>
                 <span style={{ color, fontSize: '20px', fontWeight: 700 }}>{value}</span>
-                <span style={{ color: '#94A3B8', fontSize: '10px', marginLeft: '4px', textTransform: 'uppercase' }}>{label}</span>
+                <span style={{ color: '#9FB3C8', fontSize: '10px', marginLeft: '4px', textTransform: 'uppercase' }}>{label}</span>
               </div>
             ))}
           </div>

@@ -5,7 +5,7 @@ import { PostEditor } from './PostEditor';
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 const STATUS_COLORS: Record<string, string> = {
-  upcoming: '#7C3AED',
+  upcoming: '#6CCBEA',
   posted: '#10B981',
   skipped: '#F59E0B',
   failed: '#EF4444',
@@ -61,7 +61,7 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
 
   // Empty cells before first day
   for (let i = 0; i < firstDay; i++) {
-    cells.push(<div key={`empty-${i}`} style={{ background: '#0F0F1A', borderRadius: '8px', minHeight: '80px' }} />);
+    cells.push(<div key={`empty-${i}`} style={{ background: '#0B1622', borderRadius: '8px', minHeight: '80px' }} />);
   }
 
   // Day cells
@@ -75,20 +75,20 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
         key={dateStr}
         onClick={() => post && setEditingPost(post)}
         style={{
-          background: isToday ? '#252540' : '#1A1A2E',
-          border: `1px solid ${isToday ? '#7C3AED' : '#252540'}`,
+          background: isToday ? '#20344A' : '#101E2E',
+          border: `1px solid ${isToday ? '#6CCBEA' : '#20344A'}`,
           borderRadius: '8px',
           padding: '8px',
           minHeight: '80px',
           cursor: post ? 'pointer' : 'default',
           transition: 'border-color 0.2s',
         }}
-        onMouseEnter={(e) => post && (e.currentTarget.style.borderColor = '#7C3AED')}
-        onMouseLeave={(e) => (e.currentTarget.style.borderColor = isToday ? '#7C3AED' : '#252540')}
+        onMouseEnter={(e) => post && (e.currentTarget.style.borderColor = '#6CCBEA')}
+        onMouseLeave={(e) => (e.currentTarget.style.borderColor = isToday ? '#6CCBEA' : '#20344A')}
       >
         <div style={{
           fontSize: '12px',
-          color: isToday ? '#7C3AED' : '#94A3B8',
+          color: isToday ? '#6CCBEA' : '#9FB3C8',
           fontWeight: isToday ? 700 : 400,
           marginBottom: '6px',
         }}>
@@ -99,7 +99,7 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
             <span style={{ fontSize: '14px' }}>{TYPE_ICONS[post.post_type] || '📝'}</span>
             <div style={{
               width: '8px', height: '8px', borderRadius: '50%',
-              background: STATUS_COLORS[post.status] || '#94A3B8',
+              background: STATUS_COLORS[post.status] || '#9FB3C8',
             }} />
           </div>
         )}
@@ -115,17 +115,17 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
         marginBottom: '16px',
       }}>
         <button onClick={prevMonth} style={{
-          background: '#252540', border: 'none', borderRadius: '8px',
-          padding: '8px 16px', color: '#F1F5F9', cursor: 'pointer', fontSize: '14px',
+          background: '#20344A', border: 'none', borderRadius: '8px',
+          padding: '8px 16px', color: '#EDF3F9', cursor: 'pointer', fontSize: '14px',
         }}>
           ← Prev
         </button>
-        <h3 style={{ color: '#F1F5F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
+        <h3 style={{ color: '#EDF3F9', fontSize: '18px', fontWeight: 600, margin: 0 }}>
           {monthLabel}
         </h3>
         <button onClick={nextMonth} style={{
-          background: '#252540', border: 'none', borderRadius: '8px',
-          padding: '8px 16px', color: '#F1F5F9', cursor: 'pointer', fontSize: '14px',
+          background: '#20344A', border: 'none', borderRadius: '8px',
+          padding: '8px 16px', color: '#EDF3F9', cursor: 'pointer', fontSize: '14px',
         }}>
           Next →
         </button>
@@ -138,7 +138,7 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
       }}>
         {DAYS.map((day) => (
           <div key={day} style={{
-            textAlign: 'center', color: '#94A3B8', fontSize: '12px',
+            textAlign: 'center', color: '#9FB3C8', fontSize: '12px',
             fontWeight: 600, padding: '6px 0',
           }}>
             {day}
@@ -158,7 +158,7 @@ export function PostCalendar({ posts, onUpdate, onSkip, onRetry }: Props) {
         {Object.entries(STATUS_COLORS).map(([status, color]) => (
           <div key={status} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: color }} />
-            <span style={{ color: '#94A3B8', fontSize: '12px', textTransform: 'capitalize' }}>{status}</span>
+            <span style={{ color: '#9FB3C8', fontSize: '12px', textTransform: 'capitalize' }}>{status}</span>
           </div>
         ))}
       </div>

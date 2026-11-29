@@ -9,11 +9,11 @@ export default function AdminApp() {
   if (loading) {
     return (
       <div style={{
-        minHeight: '100vh', background: '#0F0F1A',
+        minHeight: '100vh', background: '#0B1622',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
         fontFamily: 'Inter, system-ui, sans-serif',
       }}>
-        <p style={{ color: '#94A3B8', fontSize: '16px' }}>Loading...</p>
+        <p style={{ color: '#9FB3C8', fontSize: '16px' }}>Loading...</p>
       </div>
     );
   }
@@ -26,18 +26,18 @@ export default function AdminApp() {
   if (!user.email?.endsWith('@engagequalia.com')) {
     return (
       <div style={{
-        minHeight: '100vh', background: '#0F0F1A',
+        minHeight: '100vh', background: '#0B1622',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
         fontFamily: 'Inter, system-ui, sans-serif',
       }}>
         <div style={{ textAlign: 'center' }}>
           <p style={{ color: '#EF4444', fontSize: '16px', fontWeight: 600 }}>Access Denied</p>
-          <p style={{ color: '#94A3B8', fontSize: '14px', margin: '8px 0 20px' }}>
+          <p style={{ color: '#9FB3C8', fontSize: '14px', margin: '8px 0 20px' }}>
             Only @engagequalia.com accounts can access the dashboard.
           </p>
           <button onClick={signOut} style={{
-            padding: '10px 20px', background: '#252540', border: 'none',
-            borderRadius: '8px', color: '#94A3B8', cursor: 'pointer',
+            padding: '10px 20px', background: '#20344A', border: 'none',
+            borderRadius: '8px', color: '#9FB3C8', cursor: 'pointer',
           }}>Sign Out</button>
         </div>
       </div>
