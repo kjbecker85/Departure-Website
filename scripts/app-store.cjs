@@ -675,12 +675,26 @@ async function processRelease(req) {
     fail('version', e);
     return out;
   }
-  const verState = versionState(ver);
+  let verState = versionState(ver);
   if (SUBMITTED_VERSION_STATES.has(verState)) {
-    step('stop', 'skipped', { reason: `version ${version} is already ${verState}; nothing changed` });
-    out.ok = true;
-    out.finalVersionState = verState;
-    return out;
+    // "withdraw": true takes this same version back from review so it can be
+    // edited (new screenshots, new text) and sent again in this run.
+    if (req.withdraw === true && !LIVE_VERSION_STATES.has(verState) && verState !== 'PENDING_DEVELOPER_RELEASE') {
+      if (!(await withdrawVersion(ver, step, fail))) return out;
+      try {
+        ver = await findVersion(version);
+        verState = versionState(ver);
+        step('version', 'editable again', { id: ver.id, state: verState });
+      } catch (e) {
+        fail('version', e);
+        return out;
+      }
+    } else {
+      step('stop', 'skipped', { reason: `version ${version} is already ${verState}; nothing changed` });
+      out.ok = true;
+      out.finalVersionState = verState;
+      return out;
+    }
   }
   // READY_FOR_REVIEW: added to a review submission that was not sent yet; still editable.
   if (!EDITABLE_VERSION_STATES.has(verState) && verState !== 'READY_FOR_REVIEW') {
