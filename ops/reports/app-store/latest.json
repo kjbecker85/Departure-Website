@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T01:04:44.218Z",
-  "startedAt": "2026-11-30T01:04:05.651Z",
+  "generatedAt": "2026-11-30T01:48:13.247Z",
+  "startedAt": "2026-11-30T01:47:06.724Z",
   "trigger": "push",
-  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46332571901",
+  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46336896668",
   "ok": true,
   "errors": [],
   "applied": null,
   "release": {
-    "ok": true,
+    "ok": false,
     "file": "ops/reports/app-store/last-release.json"
   },
   "otherRequests": null,
@@ -251,13 +251,6 @@
         "locale": "en-US",
         "displayType": "APP_IPHONE_65",
         "images": [
-          {
-            "fileName": "01-future-self.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/EDCFzunP5v6hS-kSJugmyw/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
           {
             "fileName": "02-coach.png",
             "width": 1284,
