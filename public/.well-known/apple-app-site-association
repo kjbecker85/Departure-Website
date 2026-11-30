@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "787274KGPZ.com.qualia.fitness",
+        "appIDs": ["787274KGPZ.com.qualia.fitness"],
+        "paths": ["/join/*"],
+        "components": [
+          { "/": "/join/*", "comment": "Team invite links open the Join Team screen in the app" }
+        ]
+      }
+    ]
+  }
+}
