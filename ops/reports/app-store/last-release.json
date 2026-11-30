@@ -1,29 +1,29 @@
 {
-  "startedAt": "2026-11-30T01:47:06.728Z",
+  "startedAt": "2026-11-30T01:52:34.513Z",
   "request": {
     "version": "1.3.2",
     "build": "62",
     "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star.",
-    "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Recruit to Legend\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
+    "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
     "promotionalText": "New: your own AI coach. It plans your training from your workouts, logs your sets when you say them, and knows every screen. Free, no ads.",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": true,
     "screenshots": {
       "APP_IPHONE_65": "ops/app-store/screenshots/iphone-65"
     },
-    "note": "Kyle, 2026-11-29: release the coach and the new ranks. Step 2 of 2: submits 1.3.2 build 62 for review (App Privacy already covers coach messages as Other User Content). Releases by itself after approval."
+    "note": "Kyle, 2026-11-29: release the coach and the new ranks. Retry of step 2: submits 1.3.2 build 62. Ranks and Home screenshots retaken with the new badges; description names the new ranks. The first try stopped when Apple refused a screenshot delete (401)."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-11-30T01:47:06.728Z"
+      "at": "2026-11-30T01:52:34.513Z"
     },
     {
       "step": "version",
       "status": "found",
-      "at": "2026-11-30T01:47:07.111Z",
+      "at": "2026-11-30T01:52:34.943Z",
       "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
       "state": "PREPARE_FOR_SUBMISSION",
       "releaseType": "AFTER_APPROVAL"
@@ -31,7 +31,7 @@
     {
       "step": "build",
       "status": "valid",
-      "at": "2026-11-30T01:47:07.228Z",
+      "at": "2026-11-30T01:52:35.074Z",
       "id": "f104e93a-986d-40e5-98d0-165b584add65",
       "uploadedDate": "2026-11-29T17:01:27-08:00",
       "usesNonExemptEncryption": false,
@@ -40,19 +40,19 @@
     {
       "step": "exportCompliance",
       "status": "already set",
-      "at": "2026-11-30T01:47:07.228Z",
+      "at": "2026-11-30T01:52:35.074Z",
       "usesNonExemptEncryption": false
     },
     {
       "step": "attachBuild",
       "status": "already attached",
-      "at": "2026-11-30T01:47:07.228Z",
+      "at": "2026-11-30T01:52:35.074Z",
       "buildId": "f104e93a-986d-40e5-98d0-165b584add65"
     },
     {
       "step": "versionLocalization",
       "status": "ok",
-      "at": "2026-11-30T01:47:07.640Z",
+      "at": "2026-11-30T01:52:35.566Z",
       "id": "15d06173-7a47-4fb0-8c51-5a83826e6dd4",
       "before": {
         "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star.",
@@ -62,46 +62,126 @@
       "after": {
         "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star.",
         "promotionalText": "New: your own AI coach. It plans your training from your workouts, logs your sets when you say them, and knows every screen. Free, no ads.",
-        "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Recruit to Legend\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners."
+        "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners."
       }
     },
     {
       "step": "appInfoLocalization",
       "status": "skipped",
-      "at": "2026-11-30T01:47:07.640Z",
+      "at": "2026-11-30T01:52:35.566Z",
       "reason": "no subtitle or privacyPolicyUrl in the request"
     },
     {
       "step": "screenshots APP_IPHONE_65",
-      "status": "error",
-      "at": "2026-11-30T01:48:08.827Z",
-      "error": "DELETE /v1/appScreenshots/ff000019-3065-8a53-8008-5a44e2c734af -> 401 NOT_AUTHORIZED Authentication credentials are missing or invalid.: Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens",
-      "apiErrors": [
+      "status": "ok",
+      "at": "2026-11-30T01:53:06.666Z",
+      "setId": "622129e6-0327-4537-938d-780c8b03fc67",
+      "removed": 9,
+      "uploaded": [
         {
-          "status": "401",
-          "code": "NOT_AUTHORIZED",
-          "title": "Authentication credentials are missing or invalid.",
-          "detail": "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens"
+          "id": "09c00019-3065-8a53-8036-38b11a883964",
+          "fileName": "01-future-self.png",
+          "bytes": 1578192,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "78000019-3065-8a53-8017-98118fd4d517",
+          "fileName": "02-coach.png",
+          "bytes": 1250674,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "b4000019-3065-8a53-803d-19ca2de8a038",
+          "fileName": "03-coach-plan.png",
+          "bytes": 537457,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "a0c00019-3065-8a53-8007-54a5a8b0f624",
+          "fileName": "04-battles.png",
+          "bytes": 1905045,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "25400019-3065-8a53-800d-34224e9069bf",
+          "fileName": "05-coach-log.png",
+          "bytes": 516306,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "fa800019-3065-8a53-802c-e3641d60bfbd",
+          "fileName": "06-log-workout.png",
+          "bytes": 423219,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "f4c00019-3065-8a53-8002-762fd58519dd",
+          "fileName": "07-team-warpath.png",
+          "bytes": 1433424,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "c5c00019-3065-8a53-802a-df6650e4e217",
+          "fileName": "08-equip.png",
+          "bytes": 1413176,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "fe800019-3065-8a53-8006-c1640041e2b9",
+          "fileName": "09-ranks.png",
+          "bytes": 414049,
+          "state": "COMPLETE",
+          "errors": []
+        },
+        {
+          "id": "69400019-3065-8a53-803c-707bcdc9f25e",
+          "fileName": "10-home.png",
+          "bytes": 852908,
+          "state": "COMPLETE",
+          "errors": []
         }
-      ],
-      "httpStatus": 401,
-      "setId": "622129e6-0327-4537-938d-780c8b03fc67"
+      ]
     },
     {
       "step": "releaseType",
       "status": "ok",
-      "at": "2026-11-30T01:48:10.181Z",
+      "at": "2026-11-30T01:53:07.818Z",
       "before": "AFTER_APPROVAL",
       "after": "AFTER_APPROVAL"
     },
     {
+      "step": "reviewSubmission",
+      "status": "created",
+      "at": "2026-11-30T01:53:08.287Z",
+      "id": "f3ce22da-34ed-419a-934b-dd7169577a1b",
+      "state": "READY_FOR_REVIEW"
+    },
+    {
+      "step": "reviewSubmissionItem",
+      "status": "created",
+      "at": "2026-11-30T01:53:13.149Z",
+      "id": "ZjNjZTIyZGEtMzRlZC00MTlhLTkzNGItZGQ3MTY5NTc3YTFifDZ8ODk2NDQwNDY2",
+      "state": "READY_FOR_REVIEW"
+    },
+    {
       "step": "submit",
-      "status": "error",
-      "at": "2026-11-30T01:48:10.181Z",
-      "error": "not submitted because these steps failed: screenshots APP_IPHONE_65"
+      "status": "ok",
+      "at": "2026-11-30T01:53:18.317Z",
+      "reviewSubmissionId": "f3ce22da-34ed-419a-934b-dd7169577a1b",
+      "state": "WAITING_FOR_REVIEW",
+      "submittedDate": "2026-11-30T01:53:16.748Z"
     }
   ],
-  "ok": false,
-  "finalVersionState": "PREPARE_FOR_SUBMISSION",
-  "finishedAt": "2026-11-30T01:48:10.370Z"
+  "ok": true,
+  "reviewSubmissionState": "WAITING_FOR_REVIEW",
+  "finalVersionState": "WAITING_FOR_REVIEW",
+  "finishedAt": "2026-11-30T01:53:19.645Z"
 }
