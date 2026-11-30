@@ -1,0 +1,26 @@
+---
+// GitHub Pages serves this page for any address it has no file for. A team
+// invite link (/join/<CODE>) is sent on to the join page with the code kept.
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Page not found" description="This page does not exist on the Departure website.">
+  <script is:inline>
+    (function () {
+      var m = location.pathname.match(/^\/join\/([^/]+)\/?$/);
+      if (m) {
+        var p = new URLSearchParams(location.search);
+        var q = 'code=' + encodeURIComponent(decodeURIComponent(m[1]));
+        if (p.get('from')) q += '&from=' + encodeURIComponent(p.get('from'));
+        location.replace('/join/?' + q);
+      }
+    })();
+  </script>
+  <section class="py-24">
+    <div class="max-w-md mx-auto px-4 text-center">
+      <h1 class="text-3xl font-bold mb-3">Page not found</h1>
+      <p class="text-text-muted mb-8">There is no page at this address. The home page has everything about Departure.</p>
+      <a href="/" class="inline-block bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">Go Home</a>
+    </div>
+  </section>
+</Layout>
