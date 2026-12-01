@@ -1,15 +1,12 @@
 {
-  "generatedAt": "2026-11-30T01:53:22.331Z",
-  "startedAt": "2026-11-30T01:52:34.508Z",
-  "trigger": "push",
-  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46337418308",
+  "generatedAt": "2026-12-01T00:07:04.745Z",
+  "startedAt": "2026-12-01T00:07:01.018Z",
+  "trigger": "schedule",
+  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46542420103",
   "ok": true,
   "errors": [],
   "applied": null,
-  "release": {
-    "ok": true,
-    "file": "ops/reports/app-store/last-release.json"
-  },
+  "release": null,
   "otherRequests": null,
   "appId": "6761634387",
   "app": {
@@ -23,13 +20,13 @@
     {
       "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
       "versionString": "1.3.2",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
-      "appVersionState": "WAITING_FOR_REVIEW",
+      "state": "READY_FOR_DISTRIBUTION",
+      "appStoreState": "READY_FOR_SALE",
+      "appVersionState": "READY_FOR_DISTRIBUTION",
       "releaseType": "AFTER_APPROVAL",
       "createdDate": "2026-11-29T13:54:18-08:00",
       "editable": false,
-      "live": false
+      "live": true
     },
     {
       "id": "5e5c3794-3857-44e5-b5e7-70cf9f7edbff",
@@ -121,112 +118,36 @@
     }
   ],
   "liveVersion": {
-    "id": "5e5c3794-3857-44e5-b5e7-70cf9f7edbff",
-    "versionString": "1.2.0",
+    "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
+    "versionString": "1.3.2",
     "state": "READY_FOR_DISTRIBUTION",
     "appStoreState": "READY_FOR_SALE",
     "appVersionState": "READY_FOR_DISTRIBUTION",
     "releaseType": "AFTER_APPROVAL",
-    "createdDate": "2026-11-28T16:07:25-08:00",
+    "createdDate": "2026-11-29T13:54:18-08:00",
     "editable": false,
     "live": true
   },
-  "pendingVersions": [
-    {
-      "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
-      "versionString": "1.3.2",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
-      "appVersionState": "WAITING_FOR_REVIEW",
-      "releaseType": "AFTER_APPROVAL",
-      "createdDate": "2026-11-29T13:54:18-08:00",
-      "editable": false,
-      "live": false
-    }
-  ],
+  "pendingVersions": [],
   "editableVersion": null,
   "notes": [
     "No editable App Store version. Listing changes other than promotional text need a new version."
   ],
   "versionLocalizations": {
-    "1.2.0": [
+    "1.3.2": [
       {
-        "id": "46b889e8-e26d-459c-b73f-f0f631554d8b",
-        "description": "Log real sets, reps and weight. Every set earns XP.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Recruit to Legend\n• Gear drops that make your warrior stronger\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
+        "id": "15d06173-7a47-4fb0-8c51-5a83826e6dd4",
+        "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
         "locale": "en-US",
         "keywords": "workout,tracker,lifting,weightlifting,strength,exercise,game,gamified,rpg,xp,habit,team,monster,raid",
         "marketingUrl": "https://departure.engagequalia.com",
-        "promotionalText": "New: repeat your last workout in three taps and keep every set in your routines. Your lifts earn XP. Your team fights bosses. Free, no ads.",
+        "promotionalText": "New: your own AI coach. It plans your training from your workouts, logs your sets when you say them, and knows every screen. Free, no ads.",
         "supportUrl": "https://departure.engagequalia.com/support",
-        "whatsNew": "The battles move.\n\nMonster Ambush and Warpath fights are now real fights. Your warrior winds up, strikes, takes hits and lands the finishing blow, and every monster fights back with its own attacks: claws, slams, fire, roars and ranged shots.\n\n- New battle animation for every rank warrior and 90 monsters.\n- Sound on every hit, a war drum for each round, and battle music.\n- Haptics you can feel when a blow lands.\n- Your whole team stands together and fights together on the Warpath.\n\nAlso in this version:\n- Warpath fights now measure your team against all four of a monster's stats, and the later monsters are rebalanced.\n- The Warpath map is one winding trail.\n- A \"How it works\" button on every main screen opens a short video for that screen."
+        "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star."
       }
     ]
   },
   "screenshots": {
-    "1.2.0": [
-      {
-        "locale": "en-US",
-        "displayType": "APP_IPHONE_65",
-        "images": [
-          {
-            "fileName": "01-future-self.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/rO_SWhNTE7lCuWxcg4HR6Q/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "02-battles.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/3OMOKGjAmw4CCwPYCxLfgw/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "03-log-workout.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/k8w3sLfwxwtUpg5GYTYgOA/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "04-team-warpath.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/dYWG-7iO-jQT-Y-ZlMQ_1w/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "05-home.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/hnm2liFsWKkQNMMDbRmT-g/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "06-equip.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/C9gZx7k-T2UMxGfT5-0NhA/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "07-arena.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/lbHxb6LANP1TmkJRjWTNPA/1284x2778bb.png",
-            "state": "COMPLETE"
-          },
-          {
-            "fileName": "08-ranks.png",
-            "width": 1284,
-            "height": 2778,
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/pmX5O9NJAbAQirdoXA0y1A/1284x2778bb.png",
-            "state": "COMPLETE"
-          }
-        ]
-      }
-    ],
     "1.3.2": [
       {
         "locale": "en-US",
@@ -308,26 +229,9 @@
   },
   "appInfos": [
     {
-      "id": "65166a44-4a22-43d0-a754-7dc3612b7ff1",
+      "id": "421ddca4-562e-4951-8840-9e3f2aa89e57",
       "state": "READY_FOR_DISTRIBUTION",
       "appStoreState": "READY_FOR_SALE",
-      "editable": false,
-      "localizations": [
-        {
-          "id": "9108b553-7329-459c-9906-8871499555c9",
-          "locale": "en-US",
-          "name": "Departure: Fitness Quest",
-          "subtitle": "Gym Log, Ranks & Boss Fights",
-          "privacyPolicyUrl": "https://departure.engagequalia.com/privacy/",
-          "privacyChoicesUrl": null,
-          "privacyPolicyText": null
-        }
-      ]
-    },
-    {
-      "id": "421ddca4-562e-4951-8840-9e3f2aa89e57",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
       "editable": false,
       "localizations": [
         {
