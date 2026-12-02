@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T00:07:04.745Z",
-  "startedAt": "2026-12-01T00:07:01.018Z",
+  "generatedAt": "2026-12-02T09:03:20.417Z",
+  "startedAt": "2026-12-02T09:03:17.123Z",
   "trigger": "schedule",
-  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46542420103",
+  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/46847077357",
   "ok": true,
   "errors": [],
   "applied": null,
@@ -250,11 +250,11 @@
     "available": true,
     "source": "itunes.apple.com/lookup (country us)",
     "averageUserRating": 5,
-    "userRatingCount": 6,
+    "userRatingCount": 7,
     "averageUserRatingForCurrentVersion": 5,
-    "userRatingCountForCurrentVersion": 6,
-    "storeVersion": "1.2.0",
-    "currentVersionReleaseDate": "2026-11-29T16:51:38Z"
+    "userRatingCountForCurrentVersion": 7,
+    "storeVersion": "1.3.2",
+    "currentVersionReleaseDate": "2026-11-30T14:43:08Z"
   },
   "customerReviews": [
     {
