@@ -5,13 +5,15 @@ interface Props {
   title: string;
   description?: string;
   ogImage?: string;
+  noindex?: boolean;
 }
 
 const SITE_URL = 'https://departure.engagequalia.com';
 const {
   title,
-  description = "Departure is a free iPhone app that logs your real workouts, with sets, reps and weight, and turns them into a role playing game with ranks, gear and team monster battles. It is built for adults.",
-  ogImage = '/social/home-screen.jpg'
+  description = "Departure is a free app for iPhone and Android that logs your real workouts, with sets, reps and weight, and turns them into a role playing game with ranks, gear and team monster battles. It is built for adults.",
+  ogImage = '/social/home-screen.jpg',
+  noindex = false
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, SITE_URL).href;
@@ -27,7 +29,7 @@ const ogImageUrl = new URL(ogImage, SITE_URL).href;
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
     <link rel="canonical" href={canonicalUrl} />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
     <meta name="google-site-verification" content="xPEynvWHmP0yolUmFviy87MNhYVDfvUIFbUIEkxf1q8" />
     <meta name="theme-color" content="#0B1622" />
 
@@ -57,16 +59,22 @@ const ogImageUrl = new URL(ogImage, SITE_URL).href;
     <!-- Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
+      "@type": "MobileApplication",
       "name": "Departure: Fitness Quest",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "HealthApplication",
+      "applicationSubCategory": "Fitness role playing game",
       "description": "A free fitness role playing game that logs real workouts and turns them into experience points, ranks, gear and team monster battles, with dark fantasy art.",
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
+      "installUrl": "https://apps.apple.com/app/id6761634387",
+      "sameAs": [
+        "https://apps.apple.com/app/id6761634387",
+        "https://play.google.com/store/apps/details?id=com.qualia.fitness"
+      ],
       "author": {
         "@type": "Organization",
         "name": "Qualia AI",
@@ -156,6 +164,7 @@ const ogImageUrl = new URL(ogImage, SITE_URL).href;
               <a href="/team-leader" class="text-text-muted hover:text-text text-sm transition-colors">Team Leaders</a>
               <a href="/gallery" class="text-text-muted hover:text-text text-sm transition-colors">Gallery</a>
               <a href="/pricing" class="text-text-muted hover:text-text text-sm transition-colors">Pricing</a>
+              <a href="/fitness-rpg-app" class="text-text-muted hover:text-text text-sm transition-colors">What is a fitness RPG?</a>
             </div>
           </div>
           <div>

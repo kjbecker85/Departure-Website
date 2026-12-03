@@ -1,0 +1,133 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PhoneMockup from '../components/PhoneMockup.astro';
+
+const APP_STORE = 'https://apps.apple.com/app/id6761634387';
+const PLAY = 'https://play.google.com/store/apps/details?id=com.qualia.fitness';
+
+const faq = [
+  {
+    q: 'What is a fitness RPG?',
+    a: 'A fitness RPG is a workout app built like a role playing game (RPG). The workouts you log earn experience points, and those points level up a character, unlock gear and help you win battles. The game gives you a reason to come back, and the log keeps an honest record of your training.',
+  },
+  {
+    q: 'Do I need to be fit already to play Departure?',
+    a: 'No. XP comes from the work you actually log, and every exercise counts, from a walk to a heavy squat. The Domestic plan even counts household chores as training.',
+  },
+  {
+    q: 'Is Departure free?',
+    a: 'Yes. Departure is free to download on iPhone and Android, with no ads and no subscription. A free player can reach Legend, the top rank, and beat every monster. Optional one-time packs make you level faster and add extra gear slots and banners.',
+  },
+  {
+    q: 'Can I cheat my way up the ranks?',
+    a: 'Departure has anti-cheat rules that catch entries that are not believable, such as an impossible weight or a sudden jump far past your usual training. Your rank reflects honest work, and every rule is listed in the app.',
+  },
+  {
+    q: 'Do I have to play with a team?',
+    a: 'No. You can log workouts, climb the ranks and take the daily challenges alone. A team adds monster battles, a shared feed of everyone\'s workouts and teammates who notice when you train.',
+  },
+];
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<Layout
+  title="Fitness RPG App: A Gamified Workout Tracker | Departure"
+  description="Departure is a free fitness RPG app for iPhone and Android. It logs your real sets, reps and cardio, and turns them into experience points, 24 ranks, gear and team monster battles."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+  <section class="relative pt-16 pb-12 lg:pt-24 lg:pb-16 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-primary/8 via-bg to-bg pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6">A fitness RPG: your workouts level up a character</h1>
+        <p class="text-text-muted text-lg mb-4">
+          A fitness RPG is a workout tracker built like a role playing game. You train in real life, log what you did, and the game turns that work into experience points (XP), ranks, gear and battles.
+        </p>
+        <p class="text-text-muted text-lg mb-8">
+          Departure is a free fitness RPG for iPhone and Android, made for adults who train. It keeps a full workout log underneath the game, so the progress you see is progress you actually made.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href={APP_STORE} target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-white text-black px-6 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-colors">Download on the App Store</a>
+          <a href={PLAY} target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-white text-black px-6 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-colors">Get it on Google Play</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <PhoneMockup src="/screenshots/log-workout.png" alt="Logging sets, reps and weight in Departure" class="max-w-[260px] sm:max-w-[300px]" />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-surface/30">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-3xl font-bold mb-6">How a workout becomes progress in Departure</h2>
+      <ol class="space-y-6 text-text-muted text-lg list-decimal pl-6">
+        <li>
+          <strong class="text-text">You log the workout.</strong> Departure records sets, reps, weight, time and distance for more than 300 built-in exercises in 12 categories, and you can add your own. It finds your personal records for you, including an estimate of your one rep max, the most you could lift once.
+        </li>
+        <li>
+          <strong class="text-text">The workout earns XP.</strong> Every set, rep and cardio minute adds experience points. XP moves you up 24 ranks, from Recruit to Legend.
+        </li>
+        <li>
+          <strong class="text-text">Your training builds your character.</strong> Four stats grow from different kinds of work. Strength grows with the total weight you lift, Vitality with consistency, Resilience with effort and variety, and Endurance with cardio minutes.
+        </li>
+        <li>
+          <strong class="text-text">Your team fights monsters with it.</strong> Join or create a team, and your stats help it beat 24 monsters across six worlds on a journey map. Teammates see each other's workouts in a shared feed.
+        </li>
+        <li>
+          <strong class="text-text">Challenges and gear keep it fresh.</strong> A daily and a weekly challenge workout, matched to your training, pay bonus XP and coins. Gear drops from workouts and battles and makes your character stronger.
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="py-16">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-3xl font-bold mb-6">What makes a gamified workout tracker worth using</h2>
+      <p class="text-text-muted text-lg mb-4">
+        Points and badges alone wear off quickly. A game helps you train when it rewards the right things and when the log underneath is accurate enough to trust. Departure is built around three rules.
+      </p>
+      <ul class="space-y-4 text-text-muted text-lg list-disc pl-6">
+        <li><strong class="text-text">The log comes first.</strong> You can use Departure as a plain workout tracker, with your sets, plans and personal records, and the game adds to it.</li>
+        <li><strong class="text-text">Rewards follow real work.</strong> Anti-cheat rules catch entries that are not believable, so a high rank means honest training.</li>
+        <li><strong class="text-text">Other people notice.</strong> A team that counts on your workouts is a stronger reason to show up than a streak counter.</li>
+      </ul>
+      <p class="text-text-muted text-lg mt-6">
+        You can also pick one of eight training plans, such as Push/Pull/Legs, Full Body or HIIT, or build your own, and the app shows what is planned for each day. Once a week you can make a free Future Self image, an AI picture of how you could look if you follow your plan.
+      </p>
+      <p class="text-text-muted text-lg mt-6">
+        See every part in detail on the <a href="/features" class="text-primary-light underline">features page</a>, or look at the screens in the <a href="/gallery" class="text-primary-light underline">gallery</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-surface/30">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <h2 class="text-3xl font-bold mb-8">Questions</h2>
+      <div class="space-y-8">
+        {faq.map((f) => (
+          <div>
+            <h3 class="text-xl font-semibold mb-2">{f.q}</h3>
+            <p class="text-text-muted text-lg">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4">Start your first quest</h2>
+      <p class="text-text-muted text-lg mb-8">Departure is free, with no ads. Log one workout and you will see your first XP.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href={APP_STORE} target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">Download on the App Store</a>
+        <a href={PLAY} target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">Get it on Google Play</a>
+      </div>
+    </div>
+  </section>
+</Layout>
