@@ -2,7 +2,7 @@
 
 Marketing/landing site for **Departure: Fitness Quest** — a fitness RPG app by Qualia Consulting.
 The app combines real workout tracking with RPG progression, team monster battles, and AI body transformation.
-Live on the iOS App Store (id6761634387). Google Play is a closed beta.
+Live on the iOS App Store (id6761634387) and, since 2026-12-03, on Google Play (com.qualia.fitness).
 
 ## Stack
 - Astro 6 + Tailwind CSS 4 (via `@tailwindcss/vite`, not `@astrojs/tailwind`)
