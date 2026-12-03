@@ -1,0 +1,8 @@
+{
+  "version": "1.3.4",
+  "build": "65",
+  "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly.",
+  "releaseType": "AFTER_APPROVAL",
+  "submitForReview": true,
+  "note": "Feedback loop, 2026-12-02, under Kyle's rule that tester fixes ship without waiting for his yes: 1.3.3 features plus tester fixes (qualia-fitness PRs 62 and 63). Listing text and screenshots unchanged."
+}
