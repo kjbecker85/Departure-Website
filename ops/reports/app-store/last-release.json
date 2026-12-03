@@ -1,35 +1,106 @@
 {
-  "startedAt": "2026-12-03T20:43:21.110Z",
+  "startedAt": "2026-12-03T21:25:01.490Z",
   "request": {
     "version": "1.3.5",
     "build": "66",
     "whatsNew": "Your first workout is ready when you finish setup.\n\n- A five-minute starter workout with no equipment is filled in for you. Do it, change any number, and tap Finish.\n- Skipping the starting photo no longer skips the rest of setup.",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": true,
-    "note": "2026-12-03, under Kyle's standing rule that Claude ships app changes and reports after: first workout fixes (qualia-fitness PRs 66, 67, 68). Listing text and screenshots unchanged."
+    "note": "2026-12-03 retry: build 66 reached App Store Connect at 21:24 UTC (Expo submission 65e1ec3a finished late). First workout fixes, qualia-fitness PRs 66, 67, 68."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-12-03T20:43:21.110Z"
+      "at": "2026-12-03T21:25:01.490Z"
     },
     {
       "step": "version",
-      "status": "created",
-      "at": "2026-12-03T20:43:25.070Z",
+      "status": "found",
+      "at": "2026-12-03T21:25:01.916Z",
       "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "PREPARE_FOR_SUBMISSION",
+      "releaseType": "AFTER_APPROVAL"
     },
     {
       "step": "build",
-      "status": "error",
-      "at": "2026-12-03T21:12:32.771Z",
-      "error": "build 66 of 1.3.5 is NOT_FOUND after 30 check(s) over up to 30 minutes",
-      "buildId": null
+      "status": "valid",
+      "at": "2026-12-03T21:28:03.232Z",
+      "id": "61bbdf5d-2859-4e68-b6de-ecbc4532cc53",
+      "uploadedDate": "2026-12-03T13:24:53-08:00",
+      "usesNonExemptEncryption": false,
+      "polls": 4
+    },
+    {
+      "step": "exportCompliance",
+      "status": "already set",
+      "at": "2026-12-03T21:28:03.232Z",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "step": "attachBuild",
+      "status": "ok",
+      "at": "2026-12-03T21:28:05.943Z",
+      "buildId": "61bbdf5d-2859-4e68-b6de-ecbc4532cc53",
+      "replaced": null
+    },
+    {
+      "step": "versionLocalization",
+      "status": "ok",
+      "at": "2026-12-03T21:28:06.659Z",
+      "id": "fb66ce4a-7fa6-4c14-b59a-c9dcf0efa79a",
+      "before": {
+        "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly."
+      },
+      "after": {
+        "whatsNew": "Your first workout is ready when you finish setup.\n\n- A five-minute starter workout with no equipment is filled in for you. Do it, change any number, and tap Finish.\n- Skipping the starting photo no longer skips the rest of setup."
+      }
+    },
+    {
+      "step": "appInfoLocalization",
+      "status": "skipped",
+      "at": "2026-12-03T21:28:06.659Z",
+      "reason": "no subtitle or privacyPolicyUrl in the request"
+    },
+    {
+      "step": "screenshots",
+      "status": "skipped",
+      "at": "2026-12-03T21:28:06.659Z",
+      "reason": "not in the request"
+    },
+    {
+      "step": "releaseType",
+      "status": "ok",
+      "at": "2026-12-03T21:28:07.630Z",
+      "before": "AFTER_APPROVAL",
+      "after": "AFTER_APPROVAL"
+    },
+    {
+      "step": "reviewSubmission",
+      "status": "created",
+      "at": "2026-12-03T21:28:08.173Z",
+      "id": "270cafd8-f073-46ee-b474-807c08d6a9a9",
+      "state": "READY_FOR_REVIEW"
+    },
+    {
+      "step": "reviewSubmissionItem",
+      "status": "created",
+      "at": "2026-12-03T21:28:13.058Z",
+      "id": "MjcwY2FmZDgtZjA3My00NmVlLWI0NzQtODA3YzA4ZDZhOWE5fDZ8ODk2ODE0OTY2",
+      "state": "READY_FOR_REVIEW"
+    },
+    {
+      "step": "submit",
+      "status": "ok",
+      "at": "2026-12-03T21:28:18.739Z",
+      "reviewSubmissionId": "270cafd8-f073-46ee-b474-807c08d6a9a9",
+      "state": "WAITING_FOR_REVIEW",
+      "submittedDate": "2026-12-03T21:28:17.055Z"
     }
   ],
-  "ok": false,
-  "finishedAt": "2026-12-03T21:12:32.771Z"
+  "ok": true,
+  "reviewSubmissionState": "WAITING_FOR_REVIEW",
+  "finalVersionState": "WAITING_FOR_REVIEW",
+  "finishedAt": "2026-12-03T21:28:19.810Z"
 }
