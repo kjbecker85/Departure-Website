@@ -1,105 +1,35 @@
 {
-  "startedAt": "2026-12-03T04:00:41.209Z",
+  "startedAt": "2026-12-03T20:43:21.110Z",
   "request": {
-    "version": "1.3.4",
-    "build": "65",
-    "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly.",
+    "version": "1.3.5",
+    "build": "66",
+    "whatsNew": "Your first workout is ready when you finish setup.\n\n- A five-minute starter workout with no equipment is filled in for you. Do it, change any number, and tap Finish.\n- Skipping the starting photo no longer skips the rest of setup.",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": true,
-    "note": "Feedback loop, 2026-12-02, under Kyle's rule that tester fixes ship without waiting for his yes: 1.3.3 features plus tester fixes (qualia-fitness PRs 62 and 63). Listing text and screenshots unchanged."
+    "note": "2026-12-03, under Kyle's standing rule that Claude ships app changes and reports after: first workout fixes (qualia-fitness PRs 66, 67, 68). Listing text and screenshots unchanged."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-12-03T04:00:41.210Z"
+      "at": "2026-12-03T20:43:21.110Z"
     },
     {
       "step": "version",
       "status": "created",
-      "at": "2026-12-03T04:00:46.037Z",
-      "id": "9e4e6495-f297-4a52-9470-c47a028c7b93",
+      "at": "2026-12-03T20:43:25.070Z",
+      "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
       "state": "PREPARE_FOR_SUBMISSION"
     },
     {
       "step": "build",
-      "status": "valid",
-      "at": "2026-12-03T04:00:46.903Z",
-      "id": "1509d822-52fb-4018-87ef-b71cec5f61d3",
-      "uploadedDate": "2026-12-02T19:58:06-08:00",
-      "usesNonExemptEncryption": false,
-      "polls": 1
-    },
-    {
-      "step": "exportCompliance",
-      "status": "already set",
-      "at": "2026-12-03T04:00:46.903Z",
-      "usesNonExemptEncryption": false
-    },
-    {
-      "step": "attachBuild",
-      "status": "ok",
-      "at": "2026-12-03T04:00:50.102Z",
-      "buildId": "1509d822-52fb-4018-87ef-b71cec5f61d3",
-      "replaced": null
-    },
-    {
-      "step": "versionLocalization",
-      "status": "ok",
-      "at": "2026-12-03T04:00:52.156Z",
-      "id": "f58fa855-c2d8-4021-9822-3cb53cb13d9f",
-      "before": {
-        "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star."
-      },
-      "after": {
-        "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly."
-      }
-    },
-    {
-      "step": "appInfoLocalization",
-      "status": "skipped",
-      "at": "2026-12-03T04:00:52.156Z",
-      "reason": "no subtitle or privacyPolicyUrl in the request"
-    },
-    {
-      "step": "screenshots",
-      "status": "skipped",
-      "at": "2026-12-03T04:00:52.156Z",
-      "reason": "not in the request"
-    },
-    {
-      "step": "releaseType",
-      "status": "ok",
-      "at": "2026-12-03T04:00:54.069Z",
-      "before": "AFTER_APPROVAL",
-      "after": "AFTER_APPROVAL"
-    },
-    {
-      "step": "reviewSubmission",
-      "status": "created",
-      "at": "2026-12-03T04:00:58.556Z",
-      "id": "8e413ecd-de81-406e-9e07-a75d68dbc0cb",
-      "state": "READY_FOR_REVIEW"
-    },
-    {
-      "step": "reviewSubmissionItem",
-      "status": "created",
-      "at": "2026-12-03T04:01:05.055Z",
-      "id": "OGU0MTNlY2QtZGU4MS00MDZlLTllMDctYTc1ZDY4ZGJjMGNifDZ8ODk2NzQxMjQ1",
-      "state": "READY_FOR_REVIEW"
-    },
-    {
-      "step": "submit",
-      "status": "ok",
-      "at": "2026-12-03T04:01:11.040Z",
-      "reviewSubmissionId": "8e413ecd-de81-406e-9e07-a75d68dbc0cb",
-      "state": "WAITING_FOR_REVIEW",
-      "submittedDate": "2026-12-03T04:01:09.428Z"
+      "status": "error",
+      "at": "2026-12-03T21:12:32.771Z",
+      "error": "build 66 of 1.3.5 is NOT_FOUND after 30 check(s) over up to 30 minutes",
+      "buildId": null
     }
   ],
-  "ok": true,
-  "reviewSubmissionState": "WAITING_FOR_REVIEW",
-  "finalVersionState": "WAITING_FOR_REVIEW",
-  "finishedAt": "2026-12-03T04:01:11.221Z"
+  "ok": false,
+  "finishedAt": "2026-12-03T21:12:32.771Z"
 }

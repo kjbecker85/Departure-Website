@@ -1,12 +1,15 @@
 {
-  "generatedAt": "2026-12-03T13:30:31.774Z",
-  "startedAt": "2026-12-03T13:30:16.998Z",
-  "trigger": "schedule",
-  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/47116288086",
+  "generatedAt": "2026-12-03T21:12:35.461Z",
+  "startedAt": "2026-12-03T20:43:21.102Z",
+  "trigger": "push",
+  "runUrl": "https://github.com/kjbecker85/Departure-Website/actions/runs/47198811748",
   "ok": true,
   "errors": [],
   "applied": null,
-  "release": null,
+  "release": {
+    "ok": false,
+    "file": "ops/reports/app-store/last-release.json"
+  },
   "otherRequests": null,
   "appId": "6761634387",
   "app": {
@@ -18,15 +21,26 @@
   },
   "versions": [
     {
+      "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
+      "versionString": "1.3.5",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "appStoreState": "PREPARE_FOR_SUBMISSION",
+      "appVersionState": "PREPARE_FOR_SUBMISSION",
+      "releaseType": "AFTER_APPROVAL",
+      "createdDate": "2026-12-03T12:43:22-08:00",
+      "editable": true,
+      "live": false
+    },
+    {
       "id": "9e4e6495-f297-4a52-9470-c47a028c7b93",
       "versionString": "1.3.4",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
-      "appVersionState": "WAITING_FOR_REVIEW",
+      "state": "READY_FOR_DISTRIBUTION",
+      "appStoreState": "READY_FOR_SALE",
+      "appVersionState": "READY_FOR_DISTRIBUTION",
       "releaseType": "AFTER_APPROVAL",
       "createdDate": "2026-12-02T20:00:43-08:00",
       "editable": false,
-      "live": false
+      "live": true
     },
     {
       "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
@@ -115,63 +129,71 @@
       "createdDate": "2026-04-20T13:39:57-07:00",
       "editable": false,
       "live": true
-    },
-    {
-      "id": "2d0d0123-a49c-4de2-a1d3-7bb11880cb81",
-      "versionString": "1.0",
-      "state": "READY_FOR_DISTRIBUTION",
-      "appStoreState": "READY_FOR_SALE",
-      "appVersionState": "READY_FOR_DISTRIBUTION",
-      "releaseType": "AFTER_APPROVAL",
-      "createdDate": "2026-04-03T13:24:06-07:00",
-      "editable": false,
-      "live": true
     }
   ],
   "liveVersion": {
-    "id": "91ce6b57-cd9d-4aef-a603-2231a7b9708a",
-    "versionString": "1.3.2",
+    "id": "9e4e6495-f297-4a52-9470-c47a028c7b93",
+    "versionString": "1.3.4",
     "state": "READY_FOR_DISTRIBUTION",
     "appStoreState": "READY_FOR_SALE",
     "appVersionState": "READY_FOR_DISTRIBUTION",
     "releaseType": "AFTER_APPROVAL",
-    "createdDate": "2026-11-29T13:54:18-08:00",
+    "createdDate": "2026-12-02T20:00:43-08:00",
     "editable": false,
     "live": true
   },
   "pendingVersions": [
     {
-      "id": "9e4e6495-f297-4a52-9470-c47a028c7b93",
-      "versionString": "1.3.4",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
-      "appVersionState": "WAITING_FOR_REVIEW",
+      "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
+      "versionString": "1.3.5",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "appStoreState": "PREPARE_FOR_SUBMISSION",
+      "appVersionState": "PREPARE_FOR_SUBMISSION",
       "releaseType": "AFTER_APPROVAL",
-      "createdDate": "2026-12-02T20:00:43-08:00",
-      "editable": false,
+      "createdDate": "2026-12-03T12:43:22-08:00",
+      "editable": true,
       "live": false
     }
   ],
-  "editableVersion": null,
-  "notes": [
-    "No editable App Store version. Listing changes other than promotional text need a new version."
-  ],
+  "editableVersion": {
+    "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
+    "versionString": "1.3.5",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "appStoreState": "PREPARE_FOR_SUBMISSION",
+    "appVersionState": "PREPARE_FOR_SUBMISSION",
+    "releaseType": "AFTER_APPROVAL",
+    "createdDate": "2026-12-03T12:43:22-08:00",
+    "editable": true,
+    "live": false
+  },
   "versionLocalizations": {
-    "1.3.2": [
+    "1.3.4": [
       {
-        "id": "15d06173-7a47-4fb0-8c51-5a83826e6dd4",
+        "id": "f58fa855-c2d8-4021-9822-3cb53cb13d9f",
         "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
         "locale": "en-US",
         "keywords": "workout,tracker,lifting,weightlifting,strength,exercise,game,gamified,rpg,xp,habit,team,monster,raid",
         "marketingUrl": "https://departure.engagequalia.com",
         "promotionalText": "New: your own AI coach. It plans your training from your workouts, logs your sets when you say them, and knows every screen. Free, no ads.",
         "supportUrl": "https://departure.engagequalia.com/support",
-        "whatsNew": "Meet your Coach.\n\nMake your own AI training coach. Pick one of eight, from a drill sergeant to an elf ranger, or describe your own and the app paints them. Then set how your coach talks.\n\n- Ask what to train today. Your coach plans it from your own workouts and goals, and tells you why.\n- Tell it the sets you did, and it adds them to your workout. It can fix a set or take an exercise off, too.\n- It starts your routines, plans workouts for later in the week, and marks a planned workout done.\n- Ask how any screen works, when your team can fight next, or which gear to buy.\n\nYou get 15 coach messages a day for free.\n\nNew ranks, too. Your journey now runs from Wanderer to Ascendant, eight titles with three tiers each. Every title adds a blade to your badge, from a single shard up to an eight-point gold star."
+        "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly."
+      }
+    ],
+    "1.3.5": [
+      {
+        "id": "fb66ce4a-7fa6-4c14-b59a-c9dcf0efa79a",
+        "description": "Log real sets, reps and weight. Every set earns XP.\nMake your own AI coach who knows your training.\nRank up through 24 ranks and fight 24 bosses with your team.\nFree to play. No ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
+        "locale": "en-US",
+        "keywords": "workout,tracker,lifting,weightlifting,strength,exercise,game,gamified,rpg,xp,habit,team,monster,raid",
+        "marketingUrl": "https://departure.engagequalia.com",
+        "promotionalText": "New: your own AI coach. It plans your training from your workouts, logs your sets when you say them, and knows every screen. Free, no ads.",
+        "supportUrl": "https://departure.engagequalia.com/support",
+        "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly."
       }
     ]
   },
   "screenshots": {
-    "1.3.2": [
+    "1.3.4": [
       {
         "locale": "en-US",
         "displayType": "APP_IPHONE_65",
@@ -249,7 +271,7 @@
         ]
       }
     ],
-    "1.3.4": [
+    "1.3.5": [
       {
         "locale": "en-US",
         "displayType": "APP_IPHONE_65",
@@ -330,13 +352,13 @@
   },
   "appInfos": [
     {
-      "id": "421ddca4-562e-4951-8840-9e3f2aa89e57",
+      "id": "29359a5c-a05e-43f3-9bad-62a410d738e8",
       "state": "READY_FOR_DISTRIBUTION",
       "appStoreState": "READY_FOR_SALE",
       "editable": false,
       "localizations": [
         {
-          "id": "045d62cf-a31a-43b3-b5d3-d47ced2513a3",
+          "id": "a3fdb3d7-1c03-4cd2-9534-6b6f3a246c0c",
           "locale": "en-US",
           "name": "Departure: Fitness Quest",
           "subtitle": "Gym Log, Ranks & Boss Fights",
@@ -347,13 +369,13 @@
       ]
     },
     {
-      "id": "29359a5c-a05e-43f3-9bad-62a410d738e8",
-      "state": "WAITING_FOR_REVIEW",
-      "appStoreState": "WAITING_FOR_REVIEW",
-      "editable": false,
+      "id": "95e23289-fb08-41ca-bb58-f7cd32c0b3ba",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "appStoreState": "PREPARE_FOR_SUBMISSION",
+      "editable": true,
       "localizations": [
         {
-          "id": "a3fdb3d7-1c03-4cd2-9534-6b6f3a246c0c",
+          "id": "c8def8f3-1356-4361-b608-f4924f7ea66d",
           "locale": "en-US",
           "name": "Departure: Fitness Quest",
           "subtitle": "Gym Log, Ranks & Boss Fights",
@@ -371,8 +393,8 @@
     "userRatingCount": 7,
     "averageUserRatingForCurrentVersion": 5,
     "userRatingCountForCurrentVersion": 7,
-    "storeVersion": "1.3.2",
-    "currentVersionReleaseDate": "2026-11-30T14:43:08Z"
+    "storeVersion": "1.3.4",
+    "currentVersionReleaseDate": "2026-12-03T16:46:37Z"
   },
   "customerReviews": [
     {
