@@ -1,106 +1,38 @@
 {
-  "startedAt": "2026-12-03T21:25:01.490Z",
+  "startedAt": "2026-12-04T17:29:33.802Z",
   "request": {
-    "version": "1.3.5",
-    "build": "66",
-    "whatsNew": "Your first workout is ready when you finish setup.\n\n- A five-minute starter workout with no equipment is filled in for you. Do it, change any number, and tap Finish.\n- Skipping the starting photo no longer skips the rest of setup.",
+    "version": "1.3.6",
+    "build": "68",
+    "whatsNew": "Setup now picks up where you left off.\n\n- If the app closes during setup, it reopens on the screen you were on, with your answers kept.\n- Tap your coin balance on Home or in the Shop to see the coin packs.",
+    "subtitle": "Workout RPG & Gym Log Tracker",
+    "keywords": "gamified,game,level,up,lifting,weightlifting,strength,coach,ai,xp,ranked,boss,battle,team,loot,hero",
+    "description": "Departure is a workout tracker built as a fantasy role-playing game (RPG). You log your real sets, reps and weight, and every workout earns XP and powers battles against monsters. You climb 24 ranks, earn gear and fight bosses with a team of real people, while an AI coach plans your training from your own workouts. It is for people who lift or train and want a reason to keep showing up. It is free to play and has no ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": true,
-    "note": "2026-12-03 retry: build 66 reached App Store Connect at 21:24 UTC (Expo submission 65e1ec3a finished late). First workout fixes, qualia-fitness PRs 66, 67, 68."
+    "note": "2026-12-04 feedback loop: qualia-fitness PRs 70 to 73 (setup resumes after the app closes) and the 1.3.6 search listing (qualia-apps-ops marketing/departure-listing-1.3.6.json). Build 68 from Expo cloud."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-12-03T21:25:01.490Z"
+      "at": "2026-12-04T17:29:33.803Z"
     },
     {
       "step": "version",
-      "status": "found",
-      "at": "2026-12-03T21:25:01.916Z",
-      "id": "5da30181-cce2-4c14-9f05-5ed1127d3365",
-      "state": "PREPARE_FOR_SUBMISSION",
-      "releaseType": "AFTER_APPROVAL"
+      "status": "created",
+      "at": "2026-12-04T17:29:36.937Z",
+      "id": "99627dcc-549a-4627-b02d-7479a6319f02",
+      "state": "PREPARE_FOR_SUBMISSION"
     },
     {
       "step": "build",
-      "status": "valid",
-      "at": "2026-12-03T21:28:03.232Z",
-      "id": "61bbdf5d-2859-4e68-b6de-ecbc4532cc53",
-      "uploadedDate": "2026-12-03T13:24:53-08:00",
-      "usesNonExemptEncryption": false,
-      "polls": 4
-    },
-    {
-      "step": "exportCompliance",
-      "status": "already set",
-      "at": "2026-12-03T21:28:03.232Z",
-      "usesNonExemptEncryption": false
-    },
-    {
-      "step": "attachBuild",
-      "status": "ok",
-      "at": "2026-12-03T21:28:05.943Z",
-      "buildId": "61bbdf5d-2859-4e68-b6de-ecbc4532cc53",
-      "replaced": null
-    },
-    {
-      "step": "versionLocalization",
-      "status": "ok",
-      "at": "2026-12-03T21:28:06.659Z",
-      "id": "fb66ce4a-7fa6-4c14-b59a-c9dcf0efa79a",
-      "before": {
-        "whatsNew": "Log by voice, plan with your coach, and track your progress.\n\n- Your coach builds your first workout when you finish setup, and you can tell it your sets out loud.\n- Each exercise has a progress page with your best weight and volume, plus a rest timer and a plate calculator.\n- Invite a friend with a link and you both get 250 coins after their first workout. Then challenge them to a 7 day XP duel.\n- A weekly recap on Monday shows what you did last week.\n- Fixes from our testers: a back arrow in setup, the keyboard no longer hides the exercise list, and weights with a comma save correctly."
-      },
-      "after": {
-        "whatsNew": "Your first workout is ready when you finish setup.\n\n- A five-minute starter workout with no equipment is filled in for you. Do it, change any number, and tap Finish.\n- Skipping the starting photo no longer skips the rest of setup."
-      }
-    },
-    {
-      "step": "appInfoLocalization",
-      "status": "skipped",
-      "at": "2026-12-03T21:28:06.659Z",
-      "reason": "no subtitle or privacyPolicyUrl in the request"
-    },
-    {
-      "step": "screenshots",
-      "status": "skipped",
-      "at": "2026-12-03T21:28:06.659Z",
-      "reason": "not in the request"
-    },
-    {
-      "step": "releaseType",
-      "status": "ok",
-      "at": "2026-12-03T21:28:07.630Z",
-      "before": "AFTER_APPROVAL",
-      "after": "AFTER_APPROVAL"
-    },
-    {
-      "step": "reviewSubmission",
-      "status": "created",
-      "at": "2026-12-03T21:28:08.173Z",
-      "id": "270cafd8-f073-46ee-b474-807c08d6a9a9",
-      "state": "READY_FOR_REVIEW"
-    },
-    {
-      "step": "reviewSubmissionItem",
-      "status": "created",
-      "at": "2026-12-03T21:28:13.058Z",
-      "id": "MjcwY2FmZDgtZjA3My00NmVlLWI0NzQtODA3YzA4ZDZhOWE5fDZ8ODk2ODE0OTY2",
-      "state": "READY_FOR_REVIEW"
-    },
-    {
-      "step": "submit",
-      "status": "ok",
-      "at": "2026-12-03T21:28:18.739Z",
-      "reviewSubmissionId": "270cafd8-f073-46ee-b474-807c08d6a9a9",
-      "state": "WAITING_FOR_REVIEW",
-      "submittedDate": "2026-12-03T21:28:17.055Z"
+      "status": "error",
+      "at": "2026-12-04T17:58:47.519Z",
+      "error": "build 68 of 1.3.6 is NOT_FOUND after 30 check(s) over up to 30 minutes",
+      "buildId": null
     }
   ],
-  "ok": true,
-  "reviewSubmissionState": "WAITING_FOR_REVIEW",
-  "finalVersionState": "WAITING_FOR_REVIEW",
-  "finishedAt": "2026-12-03T21:28:19.810Z"
+  "ok": false,
+  "finishedAt": "2026-12-04T17:58:47.519Z"
 }
