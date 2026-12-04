@@ -5,9 +5,10 @@
       {
         "appID": "787274KGPZ.com.qualia.fitness",
         "appIDs": ["787274KGPZ.com.qualia.fitness"],
-        "paths": ["/join/*"],
+        "paths": ["/join/*", "/clash/*"],
         "components": [
-          { "/": "/join/*", "comment": "Team invite links open the Join Team screen in the app" }
+          { "/": "/join/*", "comment": "Team invite links open the Join Team screen in the app" },
+          { "/": "/clash/*", "comment": "Creator Clash links open the clash screen in the app" }
         ]
       }
     ]

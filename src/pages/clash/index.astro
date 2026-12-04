@@ -1,0 +1,62 @@
+---
+// A Creator Clash link: https://departure.engagequalia.com/clash/<id>.
+// GitHub Pages has no page for each clash, so 404.astro sends any /clash/<id>
+// address here as /clash/?id=<id>. This page tries to open the app on the
+// clash screen (qualia-fitness://clash/<id>), and otherwise shows the store
+// buttons and what to do after installing.
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout noindex title="Pick a side in the Creator Clash" description="Two creators are racing in Departure, the app that turns your real workouts into a role playing game. Pick a side, and every workout you log adds XP to it.">
+  <section class="py-16 lg:py-24">
+    <div class="max-w-md mx-auto px-4 sm:px-6 text-center">
+      <img src="/icon-circle.png" alt="" width="88" height="88" class="mx-auto mb-6 rounded-full" />
+      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Pick a side in the Creator Clash</h1>
+      <p class="text-text-muted mb-8">
+        Two creators are racing each other in Departure, a free app that turns your real workouts into a role playing game. Join one side, and every workout you log until the clash ends adds its XP to that side. Everyone who logs a workout during the clash gets 250 coins, and the winning side also gets a banner made only for this clash.
+      </p>
+
+      <a id="open-app" href="qualia-fitness://" class="hidden w-full items-center justify-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold mb-4 transition-colors">
+        Open in Departure
+      </a>
+
+      <a href="https://apps.apple.com/app/id6761634387" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center gap-3 bg-white text-black px-6 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-colors mb-3">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        Download on the App Store
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.qualia.fitness" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center bg-surface border border-surface-light px-6 py-3 rounded-xl font-semibold hover:bg-surface-light transition-colors">
+        Get it on Google Play
+      </a>
+
+      <p id="after" class="hidden mt-10 text-text-muted text-sm">
+        After you install the app and sign up, come back and tap this link again. It opens the clash in the app, where you pick your side.
+      </p>
+
+      <p id="no-id" class="hidden mt-10 text-text-muted text-sm">
+        This link does not name a clash. When a clash is running, it also shows as a card on the Arena tab in the app, where you can pick a side.
+      </p>
+    </div>
+  </section>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var match = location.pathname.match(/^\/clash\/([^/]+)\/?$/);
+    var id = ((match ? decodeURIComponent(match[1]) : params.get('id')) || '').toLowerCase();
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) {
+      document.getElementById('no-id').classList.remove('hidden');
+      return;
+    }
+    var appUrl = 'qualia-fitness://clash/' + id;
+    var open = document.getElementById('open-app');
+    open.href = appUrl;
+    open.classList.remove('hidden');
+    open.classList.add('inline-flex');
+    document.getElementById('after').classList.remove('hidden');
+    // Try the app once on a phone. If it is not installed, the page stays.
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      setTimeout(function () { location.href = appUrl; }, 300);
+    }
+  })();
+</script>
