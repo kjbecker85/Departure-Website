@@ -14,6 +14,8 @@ import Layout from '../layouts/Layout.astro';
         if (p.get('from')) q += '&from=' + encodeURIComponent(p.get('from'));
         location.replace('/join/?' + q);
       }
+      var c = location.pathname.match(/^\/clash\/([^/]+)\/?$/);
+      if (c) location.replace('/clash/?id=' + encodeURIComponent(decodeURIComponent(c[1])));
     })();
   </script>
   <section class="py-24">
