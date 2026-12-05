@@ -1,45 +1,45 @@
 {
-  "startedAt": "2026-12-05T03:32:31.249Z",
+  "startedAt": "2026-12-05T04:21:37.517Z",
   "request": {
-    "version": "1.3.7",
-    "build": "72",
-    "fromVersion": "1.3.6",
+    "version": "1.3.8",
+    "build": "73",
+    "fromVersion": "1.3.7",
     "withdraw": true,
-    "whatsNew": "Duels now end in a fight, every achievement has a painted badge, and most screens are cleaner and easier to read.\n\n- When a duel ends, your warrior fights your rival's warrior on its own dueling ground, and you can share a picture of the result.\n- Vanguard is the new membership. It opens every coach, raises the coach's daily message limit to 100, and adds images, coins and cooldown skips every month.\n- The Shop is sorted into Packs, Coins, Boosts, Gear and Team, and gear is grouped by rarity.\n- The Equip screen shows your gear as one warrior's loadout, and equipping an item responds at once.\n- Every achievement has a painted badge with its own page, and you can share a badge with friends.\n- Your Transformation, Goals, Disciplines and Timeline are tabs on one screen, and the goal date updates as you change a number.\n- The Arena shows your team's banners and Campfire picture, the Leaderboard has a podium for the top three, and Friends shows each friend's streak and last workout.\n- The Campfire shows the whole team portrait and the full team name.\n- Screens show names, numbers and buttons. Tap the eye icon wherever you want an explanation.\n- Your coach's button sits at the bottom left, and you can drag it to either edge.",
+    "whatsNew": "Duels are now real fights, gear has new rarity colors, and XP bonuses from the Shop are smaller.\n\n- A duel is now a fight. Each warrior has hit points, and every workout you log is a strike against your rival.\n- A duel ends when one warrior is knocked out, when a player retreats, or when the time limit runs out.\n- Open a duel to watch every strike you have not seen yet, and watch the whole fight again when it is over.\n- Gear rarity has new colors: stone gray for Common, moss green for Uncommon, amber gold for Rare, ember crimson for Epic and glacial ice for Legendary.\n- XP bonuses from packs and boosts are smaller, so rank is earned by training. The Starter Pack gives 5% more XP, the Elite Pack gives 10% more, and an XP Boost gives 10% more for 24 hours.\n\nAlso new since 1.3.5:\n\n- Vanguard is the new membership. It opens every coach, raises the coach's daily message limit to 100, and adds images, coins and cooldown skips every month.\n- The Shop is sorted into Packs, Coins, Boosts, Gear and Team, and gear is grouped by rarity.\n- The Equip screen shows your gear as one warrior's loadout, and equipping an item responds at once.\n- Every achievement has a painted badge with its own page, and you can share a badge with friends.\n- Your Transformation, Goals, Disciplines and Timeline are tabs on one screen, and the goal date updates as you change a number.\n- The Arena shows your team's banners and Campfire picture, the Leaderboard has a podium for the top three, and Friends shows each friend's streak and last workout.\n- The Campfire shows the whole team portrait and the full team name.\n- Screens show names, numbers and buttons. Tap the eye icon wherever you want an explanation.\n- Your coach's button sits at the bottom left, and you can drag it to either edge.",
     "subtitle": "Workout RPG & Gym Log Tracker",
     "keywords": "gamified,game,level,up,lifting,weightlifting,strength,coach,ai,xp,ranked,boss,battle,team,loot,hero",
     "description": "Departure is a workout tracker built as a fantasy role-playing game (RPG). You log your real sets, reps and weight, and every workout earns XP and powers battles against monsters. You climb 24 ranks, earn gear and fight bosses with a team of real people, while an AI coach plans your training from your own workouts. It is for people who lift or train and want a reason to keep showing up. It is free to play and has no ads.\n\nYOUR AI COACH\n• Eight coaches, from a drill sergeant to an elf ranger. Two are free, and Vanguard opens the rest and lets you describe your own, which the app paints\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.\n\nVANGUARD, THE OPTIONAL MEMBERSHIP\nVanguard is an auto-renewing subscription, billed monthly or yearly. It opens every coach, raises the coach limit to 100 messages a day, and adds AI images, coins and cooldown skips every month. Payment is charged to your Apple Account. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period, and you can manage or cancel it in your Apple Account settings.\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://departure.engagequalia.com/privacy",
     "releaseType": "AFTER_APPROVAL",
     "submitForReview": false,
-    "note": "2026-12-04, Kyle: release 1.3.7 without testing it first. Takes 1.3.6 (build 68) back from review, renames that version to 1.3.7 and attaches the new build. Not submitted in this run: the two Vanguard subscriptions are attached first, then a second request submits."
+    "note": "2026-12-04 night, Kyle: put 1.3.8 on TestFlight and replace 1.3.7 with it in review."
   },
   "locale": "en-US",
   "steps": [
     {
       "step": "validate",
       "status": "ok",
-      "at": "2026-12-05T03:32:31.249Z"
+      "at": "2026-12-05T04:21:37.517Z"
     },
     {
       "step": "fromVersion",
       "status": "found",
-      "at": "2026-12-05T03:32:31.736Z",
+      "at": "2026-12-05T04:21:38.022Z",
       "id": "99627dcc-549a-4627-b02d-7479a6319f02",
-      "versionString": "1.3.6",
+      "versionString": "1.3.7",
       "state": "DEVELOPER_REJECTED"
     },
     {
       "step": "rename",
       "status": "ok",
-      "at": "2026-12-05T03:32:33.213Z",
+      "at": "2026-12-05T04:21:39.871Z",
       "id": "99627dcc-549a-4627-b02d-7479a6319f02",
-      "before": "1.3.6",
-      "after": "1.3.7"
+      "before": "1.3.7",
+      "after": "1.3.8"
     },
     {
       "step": "version",
       "status": "found",
-      "at": "2026-12-05T03:32:33.948Z",
+      "at": "2026-12-05T04:21:40.562Z",
       "id": "99627dcc-549a-4627-b02d-7479a6319f02",
       "state": "DEVELOPER_REJECTED",
       "releaseType": "AFTER_APPROVAL"
@@ -47,37 +47,37 @@
     {
       "step": "build",
       "status": "valid",
-      "at": "2026-12-05T03:32:34.138Z",
-      "id": "6ba37ed6-2406-4555-8065-029c9c0b5d1d",
-      "uploadedDate": "2026-12-04T19:28:47-08:00",
+      "at": "2026-12-05T04:21:40.720Z",
+      "id": "889be7d0-3675-48e5-ae45-d8a4c527013b",
+      "uploadedDate": "2026-12-04T20:16:43-08:00",
       "usesNonExemptEncryption": false,
       "polls": 1
     },
     {
       "step": "exportCompliance",
       "status": "already set",
-      "at": "2026-12-05T03:32:34.138Z",
+      "at": "2026-12-05T04:21:40.720Z",
       "usesNonExemptEncryption": false
     },
     {
       "step": "attachBuild",
       "status": "ok",
-      "at": "2026-12-05T03:32:37.288Z",
-      "buildId": "6ba37ed6-2406-4555-8065-029c9c0b5d1d",
-      "replaced": "307f68cb-01cc-4a5e-b6e3-bec4425f3dfe"
+      "at": "2026-12-05T04:21:44.949Z",
+      "buildId": "889be7d0-3675-48e5-ae45-d8a4c527013b",
+      "replaced": "6ba37ed6-2406-4555-8065-029c9c0b5d1d"
     },
     {
       "step": "versionLocalization",
       "status": "ok",
-      "at": "2026-12-05T03:32:37.878Z",
+      "at": "2026-12-05T04:21:45.316Z",
       "id": "7b442bd0-8583-4616-ba87-01bb6d845ed0",
       "before": {
-        "whatsNew": "Setup now picks up where you left off.\n\n- If the app closes during setup, it reopens on the screen you were on, with your answers kept.\n- Tap your coin balance on Home or in the Shop to see the coin packs.",
+        "whatsNew": "Duels now end in a fight, every achievement has a painted badge, and most screens are cleaner and easier to read.\n\n- When a duel ends, your warrior fights your rival's warrior on its own dueling ground, and you can share a picture of the result.\n- Vanguard is the new membership. It opens every coach, raises the coach's daily message limit to 100, and adds images, coins and cooldown skips every month.\n- The Shop is sorted into Packs, Coins, Boosts, Gear and Team, and gear is grouped by rarity.\n- The Equip screen shows your gear as one warrior's loadout, and equipping an item responds at once.\n- Every achievement has a painted badge with its own page, and you can share a badge with friends.\n- Your Transformation, Goals, Disciplines and Timeline are tabs on one screen, and the goal date updates as you change a number.\n- The Arena shows your team's banners and Campfire picture, the Leaderboard has a podium for the top three, and Friends shows each friend's streak and last workout.\n- The Campfire shows the whole team portrait and the full team name.\n- Screens show names, numbers and buttons. Tap the eye icon wherever you want an explanation.\n- Your coach's button sits at the bottom left, and you can drag it to either edge.",
         "keywords": "gamified,game,level,up,lifting,weightlifting,strength,coach,ai,xp,ranked,boss,battle,team,loot,hero",
-        "description": "Departure is a workout tracker built as a fantasy role-playing game (RPG). You log your real sets, reps and weight, and every workout earns XP and powers battles against monsters. You climb 24 ranks, earn gear and fight bosses with a team of real people, while an AI coach plans your training from your own workouts. It is for people who lift or train and want a reason to keep showing up. It is free to play and has no ads.\n\nYOUR AI COACH\n• Pick one of eight coaches, from a drill sergeant to an elf ranger, or describe your own and the app paints them\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners."
+        "description": "Departure is a workout tracker built as a fantasy role-playing game (RPG). You log your real sets, reps and weight, and every workout earns XP and powers battles against monsters. You climb 24 ranks, earn gear and fight bosses with a team of real people, while an AI coach plans your training from your own workouts. It is for people who lift or train and want a reason to keep showing up. It is free to play and has no ads.\n\nYOUR AI COACH\n• Eight coaches, from a drill sergeant to an elf ranger. Two are free, and Vanguard opens the rest and lets you describe your own, which the app paints\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.\n\nVANGUARD, THE OPTIONAL MEMBERSHIP\nVanguard is an auto-renewing subscription, billed monthly or yearly. It opens every coach, raises the coach limit to 100 messages a day, and adds AI images, coins and cooldown skips every month. Payment is charged to your Apple Account. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period, and you can manage or cancel it in your Apple Account settings.\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://departure.engagequalia.com/privacy"
       },
       "after": {
-        "whatsNew": "Duels now end in a fight, every achievement has a painted badge, and most screens are cleaner and easier to read.\n\n- When a duel ends, your warrior fights your rival's warrior on its own dueling ground, and you can share a picture of the result.\n- Vanguard is the new membership. It opens every coach, raises the coach's daily message limit to 100, and adds images, coins and cooldown skips every month.\n- The Shop is sorted into Packs, Coins, Boosts, Gear and Team, and gear is grouped by rarity.\n- The Equip screen shows your gear as one warrior's loadout, and equipping an item responds at once.\n- Every achievement has a painted badge with its own page, and you can share a badge with friends.\n- Your Transformation, Goals, Disciplines and Timeline are tabs on one screen, and the goal date updates as you change a number.\n- The Arena shows your team's banners and Campfire picture, the Leaderboard has a podium for the top three, and Friends shows each friend's streak and last workout.\n- The Campfire shows the whole team portrait and the full team name.\n- Screens show names, numbers and buttons. Tap the eye icon wherever you want an explanation.\n- Your coach's button sits at the bottom left, and you can drag it to either edge.",
+        "whatsNew": "Duels are now real fights, gear has new rarity colors, and XP bonuses from the Shop are smaller.\n\n- A duel is now a fight. Each warrior has hit points, and every workout you log is a strike against your rival.\n- A duel ends when one warrior is knocked out, when a player retreats, or when the time limit runs out.\n- Open a duel to watch every strike you have not seen yet, and watch the whole fight again when it is over.\n- Gear rarity has new colors: stone gray for Common, moss green for Uncommon, amber gold for Rare, ember crimson for Epic and glacial ice for Legendary.\n- XP bonuses from packs and boosts are smaller, so rank is earned by training. The Starter Pack gives 5% more XP, the Elite Pack gives 10% more, and an XP Boost gives 10% more for 24 hours.\n\nAlso new since 1.3.5:\n\n- Vanguard is the new membership. It opens every coach, raises the coach's daily message limit to 100, and adds images, coins and cooldown skips every month.\n- The Shop is sorted into Packs, Coins, Boosts, Gear and Team, and gear is grouped by rarity.\n- The Equip screen shows your gear as one warrior's loadout, and equipping an item responds at once.\n- Every achievement has a painted badge with its own page, and you can share a badge with friends.\n- Your Transformation, Goals, Disciplines and Timeline are tabs on one screen, and the goal date updates as you change a number.\n- The Arena shows your team's banners and Campfire picture, the Leaderboard has a podium for the top three, and Friends shows each friend's streak and last workout.\n- The Campfire shows the whole team portrait and the full team name.\n- Screens show names, numbers and buttons. Tap the eye icon wherever you want an explanation.\n- Your coach's button sits at the bottom left, and you can drag it to either edge.",
         "keywords": "gamified,game,level,up,lifting,weightlifting,strength,coach,ai,xp,ranked,boss,battle,team,loot,hero",
         "description": "Departure is a workout tracker built as a fantasy role-playing game (RPG). You log your real sets, reps and weight, and every workout earns XP and powers battles against monsters. You climb 24 ranks, earn gear and fight bosses with a team of real people, while an AI coach plans your training from your own workouts. It is for people who lift or train and want a reason to keep showing up. It is free to play and has no ads.\n\nYOUR AI COACH\n• Eight coaches, from a drill sergeant to an elf ranger. Two are free, and Vanguard opens the rest and lets you describe your own, which the app paints\n• Set how your coach talks: quiet or chatty, gentle or tough, calm or hyped\n• Ask what to train today, and your coach plans it from your own workouts and goals, and tells you why\n• Tell your coach the sets you did, and it adds them to your workout after you tap Add\n• Ask how any screen works, from the Warpath to the Shop, and which gear to buy next\n• 15 coach messages a day, free\n\nA REAL WORKOUT LOG\n• Strength, cardio, timed holds, heavy bag rounds, classes and sports\n• See what you lifted last time and repeat it in one tap\n• Repeat your last workout, or start from a saved routine\n• Runs and rides keep distance, time and pace\n• Personal records found for you, with bonuses for beating your last session\n\nA GAME THAT REWARDS SHOWING UP\n• Every workout pays XP and coins\n• 24 ranks, from Wanderer to Ascendant\n• Gear drops that make your warrior stronger\n• Battles that move: your warrior and every monster strike, take hits and fight back\n• Weekly goals and streak bonuses for training on schedule\n\nTRAIN WITH A TEAM\n• Make or join a team and pick one of 18 themes\n• Your workouts power team battles against 24 bosses, from goblins to titans\n• A team feed with reactions, and a team rank you climb together\n\nSEE YOUR FUTURE SELF\n• Add a photo and get an AI image of the body your plan is building\n\nFAIR PLAY\n• Clear scoring rules and honest weight limits, so every rank is earned\n\nYour coach is artificial intelligence. It gives general training guidance, not medical advice.\n\nDeparture is free to download and play. Optional purchases include coin packs, XP boosts, equipment slots and banners.\n\nVANGUARD, THE OPTIONAL MEMBERSHIP\nVanguard is an auto-renewing subscription, billed monthly or yearly. It opens every coach, raises the coach limit to 100 messages a day, and adds AI images, coins and cooldown skips every month. Payment is charged to your Apple Account. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period, and you can manage or cancel it in your Apple Account settings.\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://departure.engagequalia.com/privacy"
       }
@@ -85,7 +85,7 @@
     {
       "step": "appInfoLocalization",
       "status": "ok",
-      "at": "2026-12-05T03:32:39.373Z",
+      "at": "2026-12-05T04:21:46.521Z",
       "appInfoId": "f7c7edfc-37a3-4ba3-94f1-d42b91b2d452",
       "appInfoState": "PREPARE_FOR_SUBMISSION",
       "id": "6288e566-bb9c-446e-a083-bd38af0bf082",
@@ -99,24 +99,24 @@
     {
       "step": "screenshots",
       "status": "skipped",
-      "at": "2026-12-05T03:32:39.373Z",
+      "at": "2026-12-05T04:21:46.521Z",
       "reason": "not in the request"
     },
     {
       "step": "releaseType",
       "status": "ok",
-      "at": "2026-12-05T03:32:40.521Z",
+      "at": "2026-12-05T04:21:47.739Z",
       "before": "AFTER_APPROVAL",
       "after": "AFTER_APPROVAL"
     },
     {
       "step": "submit",
       "status": "skipped",
-      "at": "2026-12-05T03:32:40.521Z",
+      "at": "2026-12-05T04:21:47.739Z",
       "reason": "submitForReview is not true"
     }
   ],
   "ok": true,
   "finalVersionState": "PREPARE_FOR_SUBMISSION",
-  "finishedAt": "2026-12-05T03:32:40.672Z"
+  "finishedAt": "2026-12-05T04:21:48.474Z"
 }
