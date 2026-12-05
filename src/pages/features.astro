@@ -123,11 +123,13 @@ import PhoneMockup from '../components/PhoneMockup.astro';
       </div>
 
       <div class="mt-12 text-center">
-        <h3 class="text-xl font-semibold mb-6">8 titles with 3 levels each make 24 ranks</h3>
-        <div class="flex flex-wrap justify-center gap-3">
-          {["Recruit", "Warrior", "Gladiator", "Knight", "Champion", "Warlord", "Conqueror", "Legend"].map((rank, i) => (
-            <div class="bg-surface border border-surface-light/50 rounded-full px-4 py-2 flex items-center gap-2">
-              <span class="text-sm font-semibold" style={`color: ${['#9FB3C8', '#10B981', '#6CCBEA', '#EAF8FF', '#F59E0B', '#EF4444', '#F97316', '#FFD700'][i]}`}>{rank}</span>
+        <h3 class="text-xl font-semibold mb-2">8 titles with 3 levels each make 24 ranks</h3>
+        <p class="text-text-muted text-sm mb-6 max-w-xl mx-auto">Your badge gains a blade with every new title, from a single shard to an eight-point gold star, and a gem for every level within it.</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">
+          {["Wanderer", "Wayfarer", "Pathfinder", "Trailblazer", "Outrider", "Vanguard", "Warden", "Ascendant"].map((rank, i) => (
+            <div class="bg-surface border border-surface-light/50 rounded-full pl-2 pr-4 py-1.5 flex items-center gap-2">
+              <img src={`/ranks/title-${i + 1}.png`} alt="" width="32" height="32" class="w-8 h-8" loading="lazy" />
+              <span class="text-sm font-semibold" style={`color: ${i < 6 ? '#C3CDD8' : '#EDC765'}`}>{rank}</span>
             </div>
           ))}
         </div>
@@ -215,7 +217,7 @@ import PhoneMockup from '../components/PhoneMockup.astro';
         </div>
         <div class="flex justify-center gap-4">
           <PhoneMockup src="/screenshots/arena.png" alt="Arena screen with the Training Grounds, Skirmish, Monster Ambush and Warpath" class="max-w-[250px]" />
-          <PhoneMockup src="/screenshots/ranks.png" alt="The list of ranks, starting from Recruit" class="max-w-[250px] hidden sm:block mt-8" />
+          <PhoneMockup src="/screenshots/ranks.png" alt="The list of ranks, with the badge for each one" class="max-w-[250px] hidden sm:block mt-8" />
         </div>
       </div>
     </div>
