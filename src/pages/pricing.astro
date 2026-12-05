@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Pricing | Departure: Fitness Quest" description="Departure is free to download and play on iPhone, with no ads and no subscriptions. Workout tracking, ranks, team battles and the Future Self image all work for free, and optional one-time packs add boosts and extras.">
+<Layout title="Pricing | Departure: Fitness Quest" description="Departure is free to download and play on iPhone and Android, with no ads and no subscriptions. Workout tracking, ranks, team battles and the Future Self image all work for free, and optional one-time packs add boosts and extras.">
   <section class="pt-16 pb-8 lg:pt-24 lg:pb-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
       <h1 class="text-4xl sm:text-5xl font-extrabold mb-4">Free to play. Seriously.</h1>
@@ -45,9 +45,14 @@ import Layout from '../layouts/Layout.astro';
             ))}
           </ul>
 
-          <a href="https://apps.apple.com/app/id6761634387" target="_blank" rel="noopener" class="block text-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">
+          <div class="flex flex-col gap-3">
+      <a href="https://apps.apple.com/app/id6761634387" target="_blank" rel="noopener" class="block text-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">
             Download on the App Store
           </a>
+      <a href="https://play.google.com/store/apps/details?id=com.qualia.fitness" target="_blank" rel="noopener" class="block text-center bg-primary hover:bg-primary-light text-on-primary px-6 py-3 rounded-xl font-semibold transition-colors">
+            Get it on Google Play
+          </a>
+      </div>
         </div>
 
         <!-- Premium -->
