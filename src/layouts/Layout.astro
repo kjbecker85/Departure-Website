@@ -102,6 +102,8 @@ const ogImageUrl = new URL(ogImage, SITE_URL).href;
         else if (href.indexOf('play.google.com') !== -1) posthog.capture('play_store_click', { page: location.pathname });
       });
     </script>
+    <!-- Metricool: counts site visits and which pages are viewed, shown next to our social posts. -->
+    <script is:inline>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"67a39d6fda7048ceab1ef2c6a9a4bad9"})});</script>
   </head>
   <body class="min-h-screen bg-bg text-text">
     <nav class="fixed top-0 w-full z-50 bg-bg/80 backdrop-blur-lg border-b border-surface-light/50">
